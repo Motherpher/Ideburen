@@ -118,3 +118,15 @@ def test_no_claim_of_full_archival_audit():
     required={"POLYGONS_UNAVAILABLE","SOURCE_REFA_INCOMPLETE",
               "LICENSE_CLEARANCE_PENDING","DIRECTOR_RELEASE_APPROVAL_MISSING"}
     assert required.issubset({i["issue_id"] for i in r["findings"]})
+
+
+def test_ordinary_swedish_url_slug_not_credential_but_real_token_still_detected():
+    # The public document URL contains a Swedish word ending in 'sk',
+    # followed by a long hyphenated slug. It is not a token prefix.
+    slug = "organisatorisk-" + "hemvist-for-ideburet-offentligt-partnerskap"
+    assert gov.SECRET_PATTERN.search("https://www.uppsala.se/" + slug + ".pdf") is None
+    token = "sk-" + "Z" * 36
+    assert gov.SECRET_PATTERN.search("secret=" + repr(token))
+    assert gov.SECRET_PATTERN.search("https://example.org/?key=" + token)
+    assert gov.SECRET_PATTERN.search("Bearer " + token)
+    assert gov.SECRET_PATTERN.search("sk-proj-" + "Z" * 36)

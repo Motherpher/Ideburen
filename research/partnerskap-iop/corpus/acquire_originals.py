@@ -7,7 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 from urllib.parse import urlparse
-from urllib.request import Request, urlopen
+from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 ROOT = Path(__file__).resolve().parents[3]
 INDEX = ROOT / "research/partnerskap-iop/corpus/candidate-index-v0.2.csv"
@@ -33,6 +33,12 @@ def validate_url(url):
         raise ValueError("URL not on reviewed public publisher allowlist")
     return url
 
+class GuardedRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def acquire(ids, out):
     out = safe_target(out)
     out.mkdir(parents=True, exist_ok=True, mode=0o700)
@@ -42,6 +48,7 @@ def acquire(ids, out):
     if unknown:
         raise ValueError("Unknown candidate IDs: " + ", ".join(sorted(unknown)))
     ledger = []
+    opener = build_opener(GuardedRedirect())
     for key in dict.fromkeys(ids):
         row = candidates[key]
         source = sources.get(row["document_source_id"], {})
@@ -51,7 +58,7 @@ def acquire(ids, out):
             if source.get("access") != "public":
                 raise ValueError("No registered public original locator")
             url = validate_url(source.get("original_url", ""))
-            with urlopen(Request(url, headers={"User-Agent": "Ideburen-IOP-source-review/1.0"}), timeout=30) as resp:
+            with opener.open(Request(url, headers={"User-Agent": "Ideburen-IOP-source-review/1.0"}), timeout=30) as resp:
                 final = validate_url(resp.geturl())
                 payload = resp.read(MAX_BYTES + 1)
             if len(payload) > MAX_BYTES or not payload.startswith(b"%PDF-"):

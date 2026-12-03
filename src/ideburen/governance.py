@@ -29,7 +29,7 @@ SCANNABLE = {".py",".md",".rst",".csv",".json",".jsonl",".yml",".yaml",".toml","
 BINARY_BLOCK = {".xlsx",".xls",".xlsm",".pdf",".docx",".zip",".gpkg",".qgz",".sqlite",".db",".pem",".key"}
 SECRET_PATTERN = re.compile(
     r"(?i)(?:ghp_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|"
-    r"sk-[A-Za-z0-9_-]{24,}|"
+    r"(?<![A-Za-z0-9_])sk-[A-Za-z0-9_-]{24,}|"
     r"-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----)"
 )
 PERSONAL_EMAIL_PATTERN = re.compile(
