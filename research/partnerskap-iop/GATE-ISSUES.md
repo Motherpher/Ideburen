@@ -4,9 +4,9 @@ WP01 is closed with issues, not accepted as a completely validated national corp
 | ID | Issue | Gate / resolution |
 |---|---|---|
 | GI-01 | Source unavailable, failed extraction, or unreadable body | Exclude affected originals from analysis; obtain readable authoritative text or permitted visual review and verify. No mandatory download. |
-| GI-02 | Missing material annexes | Exclude complete-package coding for affected cases; locate and review attached work/activity/participation documents; verify relation. |
+| GI-02 | Missing material annexes or figure | Exclude complete-package coding for affected cases; locate and review attached work/activity/participation documents or material embedded figure; verify relation. |
 | GI-03 | Register or decision lead only | Context/discovery only; locate actual agreement, appendix and published/decided status before admission. |
-| GI-04 | Accessible material not fully manually reviewed in this execution | No admission by extraction length alone. Complete manual reading and verify exact status/version/locators; do not treat as access failure. |
+| GI-04 | Proposal/decision dossiers — complete approved agreement review outstanding | 13 Uppsala proposal dossiers, Göteborg proposal and Linköping conditional decision protocol source-type checked; exact final agreement status and full text not validated. Verify decision and applicable approved text; do not treat as access failure. |
 | GI-05 | Legacy inventory identity and coverage | 133 reconstructed labels/slots dispositioned, but exact old source export and version identity not verified; reconcile originals, remaining geographies and context references. |
 | GI-06 | Independent review, execution status and release rights | Internal S2 text-only admission is not S1 execution proof or full RefA. WP02 may code public text as text; unresolved passages/status explicitly marked. Independent second coder at WP03/G1; full source-specific RefA, rights, privacy and approval before G2. |
 | GI-07 | Unresolved version/partnership relations and dates | Do not merge ambiguous families; compare authoritative originals/decisions, resolve RF-SISU and Red Cross dates, Barnombudet municipal vs regional status. |
@@ -14,12 +14,12 @@ WP01 is closed with issues, not accepted as a completely validated national corp
 
 ## Affected candidate IDs
 - GI-01: IOP-C-SK-001; IOP-C-SK-002; IOP-C-SK-003; IOP-C-SK-004; IOP-C-SK-005; IOP-C-SK-006; IOP-C-SK-007; IOP-C-SK-008; IOP-C-SK-009; IOP-C-SK-010; IOP-C-SK-011; IOP-C-SK-012; IOP-C-SK-013; IOP-C-SK-014; IOP-C-HB-009; IOP-C-HB-013; IOP-C-HB-015; IOP-C-TR-001; IOP-C-TR-003; IOP-C-VG-003; IOP-C-VG-005; IOP-C-VG-006; IOP-C-VG-007; IOP-C-VG-008; IOP-C-VG-009; IOP-C-VG-010; IOP-C-VG-011; IOP-C-VG-012; IOP-C-VG-013; IOP-C-VG-014; IOP-C-VG-015; IOP-C-VG-018; IOP-C-VG-019; IOP-C-UK-014
-- GI-02: IOP-C-HB-005; IOP-C-HB-014; IOP-C-VG-001; IOP-C-VG-020
+- GI-02: IOP-C-HB-001; IOP-C-HB-005; IOP-C-HB-014; IOP-C-VG-001; IOP-C-VG-020
 - GI-03: IOP-C-UM-001; IOP-C-UM-002; IOP-C-UM-003; IOP-C-UM-004; IOP-C-UM-005; IOP-C-UM-006; IOP-C-UM-007; IOP-C-UM-008; IOP-C-UM-009; IOP-C-LU-001; IOP-C-LU-002; IOP-C-LU-003; IOP-C-LU-004; IOP-C-ST-001; IOP-C-ST-002; IOP-C-ST-003; IOP-C-ST-004; IOP-C-JK-001; IOP-C-JK-002; IOP-C-KA-001; IOP-C-KA-002; IOP-C-KA-003; IOP-C-KA-004; IOP-C-KA-005; IOP-C-KA-006; IOP-C-KA-007; IOP-C-KA-008; IOP-C-KA-009; IOP-C-KA-010; IOP-C-KA-011; IOP-C-KA-012; IOP-C-KA-013; IOP-C-RU-001; IOP-C-GO-002; IOP-C-GO-003; IOP-C-LI-002
-- GI-04: IOP-C-HB-001; IOP-C-UK-001; IOP-C-UK-002; IOP-C-UK-003; IOP-C-UK-004; IOP-C-UK-005; IOP-C-UK-006; IOP-C-UK-007; IOP-C-UK-008; IOP-C-UK-009; IOP-C-UK-010; IOP-C-UK-011; IOP-C-UK-012; IOP-C-UK-013; IOP-C-VG-016; IOP-C-GO-001; IOP-C-LI-001
-- GI-06: IOP-C-HB-002; IOP-C-HB-003; IOP-C-HB-004; IOP-C-HB-006; IOP-C-HB-007; IOP-C-HB-008; IOP-C-HB-010; IOP-C-HB-011; IOP-C-HB-012; IOP-C-HB-016; IOP-C-TR-002; IOP-C-TR-004; IOP-C-VG-002; IOP-C-VG-004; IOP-C-VG-017
+- GI-04: IOP-C-UK-001; IOP-C-UK-002; IOP-C-UK-003; IOP-C-UK-004; IOP-C-UK-005; IOP-C-UK-006; IOP-C-UK-007; IOP-C-UK-008; IOP-C-UK-009; IOP-C-UK-010; IOP-C-UK-011; IOP-C-UK-012; IOP-C-UK-013; IOP-C-GO-001; IOP-C-LI-001
+- GI-06: IOP-C-HB-002; IOP-C-HB-003; IOP-C-HB-004; IOP-C-HB-006; IOP-C-HB-007; IOP-C-HB-008; IOP-C-HB-010; IOP-C-HB-011; IOP-C-HB-012; IOP-C-HB-016; IOP-C-TR-002; IOP-C-TR-004; IOP-C-VG-002; IOP-C-VG-004; IOP-C-VG-016; IOP-C-VG-017
 - GI-05: [legacy reconciliation](corpus/legacy-reconciliation-wp01.csv).
 - GI-07: [version relations](corpus/version-relations-wp01.csv) and [historical reconciliation](corpus/RECONCILIATION.md).
 - GI-08: [pilot manifest](pilot/PILOT-MANIFEST-v0.2.csv).
 
-GI-01–05/07–08 do not block pilot work on the 13 admitted distinct S2 texts. They block claims dependent on excluded sources or corpus completeness. GI-06 retains G1/G2 HOLD until applicable independent validation and approval.
+GI-01–05/07–08 do not block pilot work on the 14 admitted distinct S2 texts. They block claims dependent on excluded sources or corpus completeness. GI-06 retains G1/G2 HOLD until applicable independent validation and approval.

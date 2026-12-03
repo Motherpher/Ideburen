@@ -141,7 +141,7 @@ iop_vg_007,public_web,IOP source discovery,Mobilitetscenter i Göteborg,public U
 iop_vg_010,public_web,IOP source discovery,Suicide Zero,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_011,public_web,IOP source discovery,Svenska Kyrkan i Borås / Kraftens hus Sjuhärad,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_015,public_web,IOP source discovery,Svenska Röda Korset / Rosengrenska stiftelsen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_vg_016,public_web,IOP source discovery,Svenska Sjöräddningssällskapet,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_vg_016,public_web,IOP source discovery,Svenska Sjöräddningssällskapet,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_vg_017,public_web,IOP source discovery,Västra Götalands Parasportförbund,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_vg_018,public_web,IOP source discovery,Ågrenska AB (svb) – familjevistelser,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_019,public_web,IOP source discovery,Ågrenska AB (svb) – vuxenvistelser,public URL in canonical source registry,,not_computed,not_archived_or_full_read
@@ -156,3 +156,14 @@ iop_ctx_varmland,public_web,public publisher,Idéburet offentligt partnerskap,pu
 iop_ctx_vasteras,public_web,public publisher,Idéburet offentligt partnerskap,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
 iop_ctx_stockholm_20260609,public_web,public publisher,Socialnämndens möte 9 juni 2026,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
 iop_ctx_stockholm_20260611,public_web,public publisher,Enskede-Årsta-Vantörs stadsdelsnämnd möte 11 juni 2026,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_001_dossier,public_web,public publisher,FUB-gården Tallkrogen — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_003_dossier,public_web,public publisher,Gottsunda teater — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_004_dossier,public_web,public publisher,NybyVision — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_005_dossier,public_web,public publisher,RF-SISU Uppland — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_006_dossier,public_web,public publisher,Diakonistiftelsen Samariterhemmet — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_008_dossier,public_web,public publisher,Föreningen Uppsala handikappidrott (UHI) — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_009_dossier,public_web,public publisher,Uppsala KFUK-KFUM — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_010_dossier,public_web,public publisher,Uppsala Länsförbund Sverige 4H — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_011_dossier,public_web,public publisher,Uppsala kvinnojour — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_012_dossier,public_web,public publisher,Uppsala rödakorskrets — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_013_dossier,public_web,public publisher,Uppsala Stadsmission — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
