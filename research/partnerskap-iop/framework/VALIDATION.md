@@ -1,0 +1,11 @@
+# Validation protocol — G0/G1
+
+G0 requires human approval of scope, domains, research questions, pilot and preliminary method before empirical use. G1 requires a calibrated codebook before production. WP01 source review precedes empirical pilot coding. Use repository HARP: ITR1, ITR2, ITR4, ITR5, ITR6; no invented ITR3. MinRA for draft; RefA for public release.
+
+Pilot 12–15 agreements selected for variation across municipality/region/state where available, urban/rural settings, actor size, sector (culture, social, health, rights, sport, community), bilateral/multilateral, older/newer, narrow/broad, levels of specification. Not a representative sample. Freeze pilot manifest and justify inclusions/exclusions. Independent human/second coder double-codes a subset (proposed minimum 4 agreements); compare evidence spans, codes, role/mandate distinctions, missingness and relations, log disagreements and reconcile. Quantitative agreement measures only where appropriate for defined units; do not use a single score as validation. Record codebook changes and re-code affected pilot passages.
+
+Acceptance: explicit inclusion/exclusion rules; original vs analysis separate; novel codes allowed; multiple needs/roles per IOP; version/appendix deduplication; independent double coding and documented disagreements; HARP source/status checks; actor/sector independence; feasible Core workload; no organization-specific quality norm; approved 1.0 codebook. Candidate scales require observable anchors, treatment of nonexclusive poles and unknowns, no totals. Full corpus and rights audit before dissemination.
+
+Risks: deductive bias, premature normalization, lexical equivalence assumptions, document/practice conflation, publication-selection bias, version inflation, local rules misread as law, template-family dependence, false precision, burdensome coding and false absence. Mitigations: inductive queue, evidence layers, coverage report, source/status separation, template provenance, Core/Extended split and unknown codes. National claims limited to observed sample, denominators explicit. Organization-specific application separate at G2.
+
+**G0 HOLD.** No pilot or national coding is authorized by establishment of this work area.

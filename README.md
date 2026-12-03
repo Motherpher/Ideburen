@@ -52,3 +52,6 @@ The reproducible v0.1.0-rc1 internal freeze validates Uppsala eight municipal 20
 
 ## SCB API Ledger (separate from WP10 public release)
 A versioned API/source registry and a policy separating juridical form from SNI now exist under `config/api_ledger/`. Execute `python -m ideburen.api_ledger validate` or `python -m ideburen.api_ledger plan --out build/api_ledger/plan.json`. This is a **dry-run only**; SCB personal API-key access, the machine-readable v2 OpenAPI contract and any live row downloads are not configured. No secrets or raw register records are committed. See [API ledger](docs/API_LEDGER.md).
+
+## Partnerskap IOP — independent research work area
+[Partnerskap IOP](research/partnerskap-iop/README.md) studies Swedish idéburna offentliga partnerskap across sectors, actors and levels of government: needs, operating areas, activities, roles, mandates and institutional arrangements. IOP-AF 0.1 is a proposed analytical framework, not a validated codebook. **G0 HOLD: no empirical coding or publication authorized.** Uses existing source registry and HARP/rights gates; no parallel source authority.

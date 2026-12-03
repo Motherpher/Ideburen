@@ -1,0 +1,20 @@
+# Partnerskap IOP
+
+**Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
+**Status:** Design / G0 HOLD.
+
+## Purpose
+National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
+
+## Workroom
+- [Status and decision gates](STATUS.md)
+- [IOP-AF v0.1 — draft framework](framework/IOP-AF-v0.1.md)
+- [Draft codebook](codebook/CODEBOOK-v0.1.md)
+- [Data and source contract](corpus/DATA-CONTRACT.md)
+- [Validation protocol](framework/VALIDATION.md)
+
+## Architecture and boundaries
+Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../docs/HARP.md), [source registry](../../docs/WP03_SOURCE_REGISTRY.md) and [licensing](../../docs/LICENSING.md). Original files and restricted staging remain outside public Git, in authorized storage. Source IDs reference the canonical manifest; IOP-specific partner/version/clause IDs are relational extensions, not competing source records. No organization-specific negotiation documents or identifiable client data are admitted. Organization-specific application is separate and not part of this national research work area.
+
+## Planned products (not yet created)
+IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
