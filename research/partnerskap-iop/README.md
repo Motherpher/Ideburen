@@ -27,3 +27,5 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 
 ## Planned products (not yet created)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
+
+**Source access:** [Direct reading protocol](corpus/ORIGINALS-PROTOCOL.md) is authoritative for IOP. Local document acquisition is optional when publisher originals are reliably readable. HARP and publication gates unchanged.

@@ -19,3 +19,5 @@ A prior discovery exercise reported 110 candidate partners/versions and 23 conte
 
 [WP01 checkpoint report](corpus/WP01-CHECKPOINT-01.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
 [WP01 checkpoint 02](corpus/WP01-CHECKPOINT-02.md) · [Current candidate index 0.2](corpus/candidate-index-v0.2.csv) · [WP02 shortlist](pilot/PILOT-SHORTLIST-v0.1.csv).
+
+Director instruction 2026-12-03: direct reading at publisher is the preferred source review route. Local download/hash is optional when direct reading suffices. Earlier acquisition-only blocker superseded; actual full reading, source status/version checks and HARP evidence still pending. No new pilot admission claimed. [Source review protocol](corpus/ORIGINALS-PROTOCOL.md).
