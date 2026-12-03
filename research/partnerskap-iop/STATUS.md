@@ -6,8 +6,8 @@
 |---|---|---|
 | IOP-WP00 | Scope, framework and draft codebook | Framework 1.0 established; pilot codebook 0.1 |
 | IOP-G0 | Approve framework design baseline | PASS — 2026-12-03 |
-| IOP-WP01 | Source reconciliation, version deduplication and HARP verification | PARTIAL — checkpoint 01, 106 candidate entries |
-| IOP-WP02 | Heterogeneous pilot, 12–15 agreements | BLOCKED — original source review pending |
+| IOP-WP01 | Source reconciliation, version deduplication and HARP verification | PARTIAL — checkpoint 02, 106 candidate entries; 11 additional source locators resolved |
+| IOP-WP02 | Heterogeneous pilot, 12–15 agreements | BLOCKED — 15 candidates shortlisted, none admitted |
 | IOP-WP03 | Independent double coding, reconciliation, codebook calibration | Not started |
 | IOP-G1 | Validate framework through pilot; approve calibrated codebook for production | HOLD |
 | IOP-WP04 | National Core analysis | Not started |
@@ -18,3 +18,4 @@
 A prior discovery exercise reported 110 candidate partners/versions and 23 contextual references. These figures are unverified inventory claims, not unique partnership counts. Checkpoint 01 has imported 106 discovery rows with canonical source linkage; the prior inventory remains unreconciled. No unique partnership count or verified pilot-ready corpus claimed. No empirical coding, legal determination, release or spatial integration performed. Parent WP00–WP10 and release status remain unchanged. IOP-WP identifiers are local to this work area.
 
 [WP01 checkpoint report](corpus/WP01-CHECKPOINT-01.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
+[WP01 checkpoint 02](corpus/WP01-CHECKPOINT-02.md) · [Current candidate index 0.2](corpus/candidate-index-v0.2.csv) · [WP02 shortlist](pilot/PILOT-SHORTLIST-v0.1.csv).

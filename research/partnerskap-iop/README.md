@@ -20,7 +20,10 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 
 ## WP01 source discovery
 - [Checkpoint 01](corpus/WP01-CHECKPOINT-01.md) — 106 candidate entries; source metadata, not approved agreements.
-- [Candidate index](corpus/candidate-index-v0.1.csv) · [Reconciliation](corpus/RECONCILIATION.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
+- [Candidate index 0.2](corpus/candidate-index-v0.2.csv) · [Reconciliation](corpus/RECONCILIATION.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
+
+- [Checkpoint 02](corpus/WP01-CHECKPOINT-02.md) — 11 additional locators resolved; original-source review pending.
+- [WP02 shortlist](pilot/PILOT-SHORTLIST-v0.1.csv) — provisional, no admitted candidates.
 
 ## Planned products (not yet created)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
