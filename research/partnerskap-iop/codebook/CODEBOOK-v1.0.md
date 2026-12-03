@@ -66,3 +66,5 @@ D1: B1–B5 kan samexistera; B0/UN när otillräckligt. Behovsgrund: deltagaruts
 5. Ingen frekvensanalys utan denominators, mall-/versionskontroll och urvalskritik. G1 kräver intern källbaserad acceptansrevision och Director-acceptans. G2 kräver full RefA, käll-/rättighets- och integritetsrevision samt publiceringsbeslut. Denna kodbok är fryst metodversion, inte bevis på genomförd G1.
 
 2026-12-04: granskningsproceduren reviderad enligt Director. Kod-ID:n och operationella regler oförändrade.
+
+**G1-revision 2026-12-04:** Tidigare pilotkodningar är inte automatiskt godkända sakpåståenden. Använd endast källkontrollerat påstående inom belagd omfattning, bevara osäkerhet, och kontrollera preliminär kodning mot original innan den används i verifierade resultat eller frekvenser. Ingen härledd aktörs- eller normativ attribution enbart från sammansatt föräldraenhet. Se [beslutsunderlag](../pilot/G1-DECISION-RECORD.md). Inga kod-ID:n ändrade.

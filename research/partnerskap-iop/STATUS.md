@@ -8,7 +8,7 @@
 | IOP-WP01 | Source reconciliation, version deduplication, HARP source review | FÄRDIG MED ISSUES |
 | IOP-WP02 | Heterogeneous pilot, 12–15 agreements | FÄRDIG MED ISSUES — 14/14 first-coded; 112 domain checks; private pilot archive verified |
 | IOP-WP03 | Internal coding revision and calibration | FÄRDIG MED ISSUES — Codebook 1.0; source precision issues remain |
-| IOP-G1 | Empirical validation and codebook approval | HOLD |
+| IOP-G1 | Internal source-based method acceptance | HOLD — audit completed; recommendation PASS for method with evidence-use limits; Director decision pending |
 | IOP-WP04 | National Core analysis | EJ PÅBÖRJAD |
 | IOP-WP05 | Extended institutional analysis | EJ PÅBÖRJAD |
 | IOP-WP06 | Comparative synthesis and outputs | EJ PÅBÖRJAD |
@@ -25,3 +25,6 @@ First-coder calibration complete; 14/14 calibration decisions, 495/495 previous 
 
 ## Director correction — 2026-12-04
 External coding, blind handoff and mandatory timing withdrawn. GI-09 and GI-12 closed by requirement withdrawal, not empirical verification. GI-10/11 remain scoped evidence issues. G1 HOLD pending internal acceptance; no external dependency. Previously uploaded technical Drive files moved to Trash. Historical archive receipts describe past storage, not current availability. No new public empirical release.
+
+## G1 internal acceptance — 2026-12-04
+17 source documents reopened as text; 46 targeted evidence units, 89 scope-limited assertion checks, 2 excluded, 478 prior assertions provisional. All 569 assertions dispositioned for use, not fully source-certified. 120-code structure validated; 0 new exact E1 spans. GI-10/11 scoped to affected evidence; no external dependencies. [Decision record](pilot/G1-DECISION-RECORD.md) · [QA receipt](pilot/G1-QA-RECEIPT.json). G1 HOLD pending Director approval of method; G2 HOLD. WP04–06 EJ PÅBÖRJAD. No technical files uploaded to Drive.

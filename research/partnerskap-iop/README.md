@@ -41,3 +41,6 @@ IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construct
 **Source access:** [Direct reading protocol](corpus/ORIGINALS-PROTOCOL.md) is authoritative for IOP. Local document acquisition is optional when publisher originals are reliably readable. HARP and publication gates unchanged.
 
 **Storage and review decision (2026-12-04):** No code or technical packages in Google Drive. External review and blind handoff requirements withdrawn. See current validation protocol; historical receipts are not current instructions.
+
+## G1 internal acceptance
+[Decision record](pilot/G1-DECISION-RECORD.md) · [QA receipt](pilot/G1-QA-RECEIPT.json). Method recommended for internal production with claim-level evidence limits; Director decision pending. No external review or Drive technical storage.
