@@ -23,3 +23,13 @@ WP01 is closed with issues, not accepted as a completely validated national corp
 - GI-08: [pilot manifest](pilot/PILOT-MANIFEST-v0.2.csv).
 
 GI-01–05/07–08 do not block pilot work on the 14 admitted distinct S2 texts. They block claims dependent on excluded sources or corpus completeness. GI-06 retains G1/G2 HOLD until applicable independent validation and approval.
+## WP02 gate issues — 2026-12-03
+WP02 execution closed with issues. Prior GI-01–08 remain in force; these additions do not waive them.
+
+| ID | Affected scope | Resolution / gate |
+|---|---|---|
+| GI-09 | All first-coder pilot assertions; four selected independent-coding cases; 14 calibration candidates | WP03 independent human/second coder segmentation, disagreement log, versioned revised codebook, recoding and Director acceptance. G1 HOLD until empirically validated. First-coder self-check is not independent. |
+| GI-10 | Evidence units, candidate term labels, exact E1 clause boundaries and visual/OCR-dependent passages | Reopen publisher originals, verify exact passage spans and locators, distinguish E1 quotation from E2/E3 and resolve compound-unit segmentation; full clause library remains gated. No verbatim extracts or unapproved derivatives in public Git. WP03/G1 and full RefA/G2 as applicable. |
+| GI-11 | Source-specific date, role/governance, amount and placeholder ambiguities identified in private audit | Resolve via original/official decision or preserve AM/UN with documented reason; no assumed executed status or silently corrected values. Impacts affected coding only; G1/G2 as relevant. |
+
+Private archive contains scope-specific audit and calibration IDs, with a verified checksum in [WP02 closure](pilot/WP02-CLOSURE.md). No private storage locator or analysis data published. WP03 may be opened; G1/G2 remain HOLD.

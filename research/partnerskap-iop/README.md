@@ -1,7 +1,7 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 EJ PÅBÖRJAD (14 internal S2 scopes admitted) / G1 HOLD.
+**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 FÄRDIG MED ISSUES (14 internal S2 scopes first-coded) / G1 HOLD.
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
@@ -27,7 +27,11 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 
 - [WP01 closure](corpus/WP01-CLOSURE.md) · [Gate issues](GATE-ISSUES.md) · [WP status protocol](WORK-PACKAGE-PROTOCOL.md).
 
-## Planned products (not yet created)
+## WP02 pilot — closed
+- [Closure](pilot/WP02-CLOSURE.md) · [Acceptance](pilot/WP02-ACCEPTANCE.md) · [QA receipt](pilot/WP02-QA-RECEIPT.json) · [WP03 handoff](pilot/WP03-HANDOFF.md).
+- First coding completed for all 14 pilot cases; private archive checksum verified. No public source-derived outputs or release approval. WP03 is EJ PÅBÖRJAD; G1/G2 HOLD.
+
+## Planned products (not yet created for production)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
 
 **Source access:** [Direct reading protocol](corpus/ORIGINALS-PROTOCOL.md) is authoritative for IOP. Local document acquisition is optional when publisher originals are reliably readable. HARP and publication gates unchanged.
