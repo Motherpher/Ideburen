@@ -1,7 +1,7 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 approved design baseline / G0 PASS / G1 HOLD.
+**Status:** IOP-AF 1.0 approved / G0 PASS / WP01 ACTIVE (direct reading) / WP02 PREPARED (awaiting source admission) / G1 HOLD.
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
