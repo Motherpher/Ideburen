@@ -1,4 +1,6 @@
-# WP03 — handoff, EJ PÅBÖRJAD
+# WP03 — historical WP02 handoff
+
+Execution subsequently closed FÄRDIG MED ISSUES. See [closure](WP03-CLOSURE.md) and [remaining independent review procedure](WP03-INDEPENDENT-REVIEW.md). The original handoff below is preserved as the execution baseline.
 Retrieve the private WP02 archive using the authorized storage system and its verified checksum in [WP02 closure](WP02-CLOSURE.md). Do not publish private locations or source-derived results.
 
 1. Supply only the private blind-coding manifest, IOP-AF 1.0 and codebook 0.1 to an independent second coder. Four selected heterogeneous cases; preserve frozen source IDs and exact publisher text.

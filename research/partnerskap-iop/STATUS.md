@@ -7,7 +7,7 @@
 | IOP-G0 | Framework design approval | PASS |
 | IOP-WP01 | Source reconciliation, version deduplication, HARP source review | FÄRDIG MED ISSUES |
 | IOP-WP02 | Heterogeneous pilot, 12–15 agreements | FÄRDIG MED ISSUES — 14/14 first-coded; 112 domain checks; private pilot archive verified |
-| IOP-WP03 | Independent double coding, reconciliation, calibration | EJ PÅBÖRJAD |
+| IOP-WP03 | Independent double coding, reconciliation, calibration | FÄRDIG MED ISSUES — first-coder calibration completed; Codebook 1.0 review candidate; independent 0/4 |
 | IOP-G1 | Empirical validation and codebook approval | HOLD |
 | IOP-WP04 | National Core analysis | EJ PÅBÖRJAD |
 | IOP-WP05 | Extended institutional analysis | EJ PÅBÖRJAD |
@@ -18,4 +18,7 @@
 
 [WP01 closure](corpus/WP01-CLOSURE.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md) · [Gate issues](GATE-ISSUES.md) · [Pilot manifest](pilot/PILOT-MANIFEST-v0.2.csv). No indefinite active WP. Parent repository gates unchanged. WP01 final addendum b968dac passed CI run 47134577617. No legal or release approval.
 ## WP02 closure — 2026-12-03
-14 pilot scopes + 2 historical comparison versions + 1 financial annex. 186 evidence units and 495 code assertions including comparators; 42 role observations; 14 calibration candidates. First coding complete, not independently validated; exact E1 clause/term checks remain. Private archive checksum verified; no empirical data or private Drive IDs published. [Closure](pilot/WP02-CLOSURE.md) · [Acceptance](pilot/WP02-ACCEPTANCE.md) · [QA receipt](pilot/WP02-QA-RECEIPT.json) · [WP03 handoff](pilot/WP03-HANDOFF.md). WP03 EJ PÅBÖRJAD. GI-09–11 registered. G1/G2 HOLD. New WP02 commit CI must be checked separately.
+14 pilot scopes + 2 historical comparison versions + 1 financial annex. 186 evidence units and 495 code assertions including comparators; 42 role observations; 14 calibration candidates. First coding complete, not independently validated; exact E1 clause/term checks remain. Private archive checksum verified; no empirical data or private Drive IDs published. [Closure](pilot/WP02-CLOSURE.md) · [Acceptance](pilot/WP02-ACCEPTANCE.md) · [QA receipt](pilot/WP02-QA-RECEIPT.json) · [WP03 handoff](pilot/WP03-HANDOFF.md). GI-09–11 registered. WP02 CI passed run 47145348400. G1/G2 HOLD.
+
+## WP03 closure — 2026-12-03
+First-coder calibration complete; 14/14 calibration decisions, 495/495 previous assertions dispositioned, 569 revised assertions, 120 code IDs. 20 internal checks passed and 30 outputs reproduced. Independent review 0/4; no exact E1 span validation; Core workload not timed. Private archives verified. [Closure](pilot/WP03-CLOSURE.md) · [Acceptance](pilot/WP03-ACCEPTANCE.md) · [QA](pilot/WP03-QA-RECEIPT.json) · [Codebook 1.0](codebook/CODEBOOK-v1.0.md). GI-09–11 remain open; GI-12 added. G1/G2 HOLD. WP04–06 remain EJ PÅBÖRJAD.

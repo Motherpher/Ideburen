@@ -1,0 +1,67 @@
+{
+  "wp": "IOP-WP03",
+  "date": "2026-12-03",
+  "status": "FÄRDIG MED ISSUES",
+  "framework": "1.0",
+  "codebook": "1.0",
+  "codebook_status": "review candidate; not G1 approved",
+  "pilot_cases": 14,
+  "source_documents": 17,
+  "evidence_units": 186,
+  "prior_assertions": 495,
+  "retained_assertions": 403,
+  "removed_assertions": 92,
+  "added_assertions": 166,
+  "new_assertions": 569,
+  "pilot_assertions_prior": 454,
+  "pilot_assertions_revised": 520,
+  "changed_units": 108,
+  "unchanged_units": 78,
+  "split_parent_units": 17,
+  "e2_components": 39,
+  "code_ids_prior": 105,
+  "code_ids_new": 15,
+  "code_ids_total": 120,
+  "calibration_questions": 14,
+  "term_source_pairs": 329,
+  "term_occurrence_rows": 341,
+  "term_exact_document_matches": 295,
+  "term_substring_matches": 16,
+  "term_no_match": 18,
+  "targeted_document_or_section_checks": 77,
+  "exact_e1_spans_verified": 0,
+  "independent_cases_selected": 4,
+  "independent_cases_completed": 0,
+  "core_assertions": 217,
+  "core_workload_timed": false,
+  "internal_regression_checks_passed": 20,
+  "deterministic_outputs_matched": 30,
+  "independent_reliability_verified": false,
+  "g1": "HOLD",
+  "g2": "HOLD",
+  "archives": [
+    {
+      "name": "IOP-WP03_Internal_Calibration_v1.0.zip",
+      "sha256": "954eb073d50a9e3a6dc4a49693403802d207d5ed23a8583edba9c7e8e6d89e03",
+      "bytes": 168853,
+      "private_readback_verified": true
+    },
+    {
+      "name": "IOP-WP03_Blind_Review_v0.1.zip",
+      "sha256": "7594a2af62cf69ab6c4ac8c5ec076679b7266a461ca150cae40674b6e257f191",
+      "bytes": 2862,
+      "private_readback_verified": true
+    }
+  ],
+  "wp02_ci": {
+    "run": 47145348400,
+    "conclusion": "success"
+  },
+  "open_issues": [
+    "GI-01–08 (unchanged)",
+    "GI-09",
+    "GI-10",
+    "GI-11",
+    "GI-12"
+  ]
+}

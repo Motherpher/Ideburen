@@ -1,0 +1,121 @@
+code,domain,label,inclusion_rule,exclusion_rule,origin,status
+D1.01,D1,samhällsutmaning,Övergripande kollektiv utmaning som avtalet söker möta.,Enbart individuell målgrupp eller verksamhetsnamn.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.02,D1,samhällsproblem,Beskrivet negativt samhällstillstånd eller problemfenomen.,Endast önskad framtid eller allmän vision.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.03,D1,samhällsbehov,Explicit behov på kollektiv eller samhällelig nivå.,Enbart samhällsnytta som förväntat resultat.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.04,D1,behovsområde,Avgränsat fält som grupperar behov.,Organisationsenhet eller verksamhetsrubrik utan behovsreferent.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.05,D1,målgruppsbehov,Tillstånd eller behov som tillskrivs avgränsad grupp.,"Enbart målgrupp, ålder eller behörighet.",0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.06,D1,verksamhetsbehov,Behov hos verksamhet eller organisation att ändra arbetssätt/kapacitet.,Målgruppsbehov utan organisatoriskt behov.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.07,D1,samverkansbehov,Uttalat behov av samordning eller gemensam förmåga.,Enbart att samarbete finns.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.08,D1,utvecklingsbehov,"Identifierat behov av förbättring, prövning eller ny förmåga.",Allmän utvecklingsambition utan behovsgrund.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.09,D1,ändamål,Övergripande avsedd nytta som motiverar överenskommelsen.,Enskild insats eller mätetal.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.10,D1,syfte,Angiven avsikt för partnerskap/verksamhet.,Enbart bakgrund eller aktivitetslista.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.11,D1,gemensamt mål,Avsett gemensamt resultat med identifierbar målbild.,En parts mål eller genomförd prestation.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.12,D1,samhällsnytta,Angiven allmän eller kollektiv nytta.,Målgruppsdefinition eller belopp i sig.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D1.13,D1,målgruppsavgränsning,"Angivna mottagare, behörighet eller geografisk/personell avgränsning.",Behovsutsaga utan avgränsning; kodas separat vid båda.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D2.01,D2,politikområde,Reglerat fält hänfört till politik- eller policyområde.,Allmän politisk hänvisning utan operativt fält.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.02,D2,sakområde,Avgränsad sakfråga inom arbetet.,En namngiven organisationsenhet.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.03,D2,tematiskt område,Samlat ämnesfält med flera möjliga insatser.,En isolerad aktivitet.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.04,D2,fokusområde,Utpekat prioriterat fält.,Allmänt syfte utan prioriterat fält.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.05,D2,strategiskt område,Långsiktigt strategiskt fält som styr arbetet.,Operativ aktivitet utan strategisk avgränsning.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.06,D2,utvecklingsområde,Avgränsat fält för utveckling.,Enbart att arbete kan utvecklas; D6 vid ändring.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.07,D2,verksamhetsområde,Organiserat arbetsfält inom partnerskapets omfattning.,Intern förvaltningsenhet; D2.19.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.08,D2,samverkansområde,Avgränsat fält för gemensam samverkan.,Värdegrund eller allmän samarbetsrelation.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.09,D2,arbetsområde,Avgränsad gruppering av arbete.,Enstaka uppgift eller organisatorisk hemvist.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.10,D2,insatsområde,Avgränsad grupp av interventioner/insatser.,En enskild insats eller målgrupp.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.11,D2,aktivitetsområde,Avgränsad grupp av konkreta handlingar.,Enstaka aktivitet eller utfall.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.12,D2,verksamhet,Namngiven eller beskriven organiserad verksamhet inom räckvidd.,Refererad extern verksamhet utan avtalsomfattning.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.13,D2,arbetssätt,Sätt att organisera/utföra arbete eller rutin.,Allmän tillitsprincip utan praktiskt arbetssätt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.14,D2,metod,Identifierbar metod eller systematiskt tillvägagångssätt.,"Enstaka aktivitet, allmän kompetens eller materialproduktion.",0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.15,D2,insats,Avgränsat svar på behov eller problem.,Övergripande ändamål eller endast resurser.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.16,D2,aktivitet,"Konkret handling; ange om exempel, plan, krav eller historisk.",Färdig produkt eller kapacitetskrav i sig.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.17,D2,prestation,Specificerad producerad eller avsedd mängd tjänst/arbete.,Tillgänglig kapacitet utan producerat arbete; D2.20.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.18,D2,leverans,Identifierbar avsedd/levererad produkt eller dokument.,Öppet arbetssätt utan avgränsad produkt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D2.19,D2,organisatorisk hemvist,Intern enhet/organ som bär ansvar för avtalsarbetet.,Reglerat operativt fält; D2.07.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D2.20,D2,kapacitetskrav,"Tillgänglighet, öppethållande, platser eller bemanning som villkor/mål.",Antal genomförda aktiviteter eller faktiska deltagare.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D3.01,D3,representation,Funktion att föra andras intressen eller perspektiv; mandat separat.,Medskapande utan representationsuppdrag.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.02,D3,rättigheter,Rättighetsfrämjande eller rättighetsbaserad stödroll.,Enbart laghänvisning.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.03,D3,kunskap,"Kunskapsproduktion, informationsöverföring eller sakkunskap som funktion.",Enbart resursinnehav eller kompetenskrav.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.04,D3,påverkan,Opinionsbildning eller påverkansfunktion.,Medverkan i styrgrupp utan påverkan i angiven mening.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.05,D3,granskning,"Angiven gransknings-, tillsyns- eller kontrollfunktion; objekt anges.",Operativt beslut om deltagande; D3.15.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.06,D3,operativ verksamhet,Funktion att genomföra verksamhet eller direkt stöd.,Enbart finansiering eller representation.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.07,D3,utveckling,Funktion att utveckla metod/verksamhet eller möjliggöra förändring.,Enbart ordinarie drift.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.08,D3,samordning,"Funktion att koordinera aktörer, processer eller insatser.",Endast medlemskap i nätverk.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.09,D3,relation,"Funktion att bygga relationer, förmedla eller mobilisera.",Enbart partsbeteckning; D3.14.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.10,D3,kapacitet,"Funktion att bygga andras/egen förmåga, utbilda eller ge kompetensstöd.",Resursbelopp utan kapacitetsfunktion.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.11,D3,styrning,Funktion i styrning/beredning/ledning; beslut separat.,Operativt individbeslut utan styrningsorgan.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.12,D3,möjliggörande,"Funktion att tillhandahålla resurser, tillgång eller organisatoriska förutsättningar.",Enbart eget operativt utförande.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.13,D3,samverkan,Identifierbar gemensam samverkansfunktion eller åtagande.,Endast ordet part/partner eller värdegrund.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D3.14,D3,relationell position,"Beteckning/placering i relation till annan aktör, t.ex. komplement eller partner.","Funktion, partsstatus eller mandat som inte beläggs separat.",1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D3.15,D3,operativt mandat,Avgränsad befogenhet att fatta operativt beslut inom gällande ram.,Allmän ansvarsfördelning eller befogenhet att ändra avtal.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D3.16,D3,medskapande,Deltagande i utformning/produktion eller gemensamt skapande.,Representation för hela målgruppen utan stöd.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D4.01,D4,initieringsmakt,Angiven initiativrätt eller dokumenterat initiativ; skilj historik och formell rätt.,Allmän samverkan eller tidigare initiativ till annan verksamhet utan kontext.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.02,D4,definitionsmakt,"Mandat att fastställa behov, mål eller tolkningsram.",Källa till behovsutsaga utan beslutanderätt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.03,D4,agendamakt,Befogenhet att fastställa prioriteringar/dagordning.,Enbart sammankallande eller protokollföring; D4.14.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.04,D4,beslutsmakt,"Belagd beslutskompetens, objekt och organ/aktör.","Närvaro, yttrande, beredning eller allmän likvärdighet.",0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.05,D4,tolkningsmakt,Befogenhet att tolka villkor eller avgöra deras tillämpning.,Allmän behovsbedömning eller kommunikationsgranskning utan tolkningsmandat.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.06,D4,resursmakt,Befogenhet att besluta om tilldelning/omfördelning eller återkrav.,Insyn i medel utan beslutskompetens; D4.13.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.07,D4,förändringsmakt,"Angiven rätt att besluta eller initiera förändring, med objekt och villkor.","Dialog, avstämning eller revision utan belagt mandat.",0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.08,D4,utvärderingsmakt,Angiven ansvarig för utvärdering eller beslut om utvärderingsram.,Enbart krav att rapportera data.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.09,D4,kommunikationsmakt,Granskning/godkännande/avsändarskap eller kontroll över kommunikation.,Informationsutbyte utan sådan befogenhet.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.10,D4,avslutsmakt,Rätt att initiera eller besluta om upphörande/utträde.,Avtalsperiod i sig; D6.01.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.11,D4,styrningsstruktur,"Organ, sammansättning eller styrningsrelation.",En parts interna drift utan samverkansstruktur.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.12,D4,konflikthantering,"Förfarande vid tvist, brist eller oenighet.",Allmän tillit utan konfliktmekanism.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D4.13,D4,insyn och informationsrätt,"Rätt att begära/ta del av information, med omfattning och begränsning.",Resursbeslut eller ändringsmandat.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D4.14,D4,mötes- och beredningsfunktion,"Sammankallande, ordförande, protokollföring eller beredning.",Automatiskt antagen agenda- eller beslutanderätt.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D5.01,D5,ekonomi,"Angiven monetär resurs, belopp eller uttrycklig finansieringsstatus.",In natura eller okänt belopp som antas vara noll.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.02,D5,personal,"Arbetsinsats, tjänst eller personell resurs.",Allmänt åtagande utan belagd arbetsinsats.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.03,D5,ideellt arbete,Volontär-/ideell arbetsinsats.,Avlönad personal eller gåva i sig.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.04,D5,lokaler/infrastruktur,"Lokaler, utrustning eller fysisk/digital infrastruktur.",Kontaktväg utan infrastrukturbidrag.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.05,D5,kunskap,Kompetens eller kunskap som resursbidrag.,Enbart kunskapsfunktion utan resursreferens.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.06,D5,nätverk,Nätverk och kontaktvägar som resursbidrag.,Endast listad aktör eller medlem.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.07,D5,organisatoriska arenor,Tillträde till forum eller institutionell arena som resurs.,Enbart lokal eller en styrgrupps namn.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.08,D5,administration,Administrativ kapacitet som bidrag.,Allmänt redovisningskrav utan resursbidrag.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.09,D5,finansieringsändamål,"Vad medel avser: ändamål, kapacitet, område, drift, kostnad, aktivitet, output.",Belopp utan identifierat finansieringsobjekt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.10,D5,villkor,"Villkor för användning, utbetalning, redovisning eller återkrav.",Enbart syfte eller belopp.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.11,D5,omfördelning,Angiven mekanism för resursfördelning/omfördelning.,Förändring av verksamhet utan resurskoppling.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D5.12,D5,förutsebarhet,"Finansiell tidshorisont, indexering eller uttryckt finansieringsstabilitet.",Avtalsperiod utan ekonomisk koppling.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.01,D6,avtalsperiod,Start/slut eller tillsvidare enligt text.,Finansieringsperiod som inte är avtalstid.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.02,D6,förlängning,"Möjlighet, process eller villkor för fortsatt avtal.",Uppsägning eller avslut i sig; D6.13.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.03,D6,översyn,Angiven revision eller återkommande omprövning.,Enbart rapportering utan översyn.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.04,D6,årsplan,Årsvis verksamhets-/aktivitetsplanering.,Enbart årsrapport eller årligt bidrag.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.05,D6,nya behov,Mekanism för att upptäcka/möta förändrade behov.,Initial behovsdefinition eller generell flexibilitet utan koppling.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.06,D6,nya områden,Mekanism för att lägga till/utvidga arbetsfält.,Ny aktivitet inom befintligt fält utan områdesändring.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.07,D6,ändrade aktiviteter,Mekanism för att ändra aktiviteter/metoder inom område.,Exempel på möjliga aktiviteter utan ändringsmekanism.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.08,D6,omfördelning,Tids-/ändringsmekanism för resursomfördelning.,Finansiell post utan förändringsmekanism.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.09,D6,godkännande,"Angivet krav på godkännande/förankring, objekt och aktör.",Enbart dialog eller avtalsperiod.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.10,D6,omvärldsförändring,Förändrade yttre omständigheter som utlöser anpassning.,Enbart löpande behovsanpassning utan omvärldsvillkor.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.11,D6,kontinuitet,Angivna mekanismer för fortlevnad eller långsiktig stabilitet.,Allmän positiv långsiktighetsfras utan mekanism.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.12,D6,överlämning,Angiven överföring av ansvar/verksamhet vid förändring/avslut.,Vanlig hänvisning av individer.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D6.13,D6,uppsägning och utträde,"Uppsägningstid, avslut eller rätt att lämna.",Förlängning i sig.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D6.14,D6,omförhandling och ändringsform,Formkrav eller procedur för att ändra avtalet.,Individanpassning inom befintligt uppdrag.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D7.01,D7,resurs,Resurs som uttryckligt uppföljningsobjekt.,Resursbidrag utan uppföljningskoppling.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.02,D7,aktivitet,Genomförande av handlingar som uppföljningsobjekt.,Aktivitetslista utan uppföljningskoppling.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.03,D7,prestation,Producerad/avsedd output som uppföljningsobjekt.,"Allmän rapport, kapacitet eller faktisk förändring i individ.",0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.04,D7,räckvidd,"Kontakter, deltagare eller vilka som nås.",Tillgängliga platser utan faktisk/avsedd räckviddsmätning.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.05,D7,individutfall,"Förändring på individnivå som mål, indikator eller utfall; status separat.",Deltagande eller självskattning som metod utan angivet förändringsobjekt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.06,D7,grupputfall,Förändring för en definierad grupp.,Individdata eller räckvidd utan gruppförändring.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.07,D7,verksamhetsutfall,Förändring i verksamhetens funktion/kvalitet som uppföljningsobjekt.,Löpande rapportering utan utfallsobjekt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.08,D7,kapacitetsutfall,Förändring i förmåga/kompetens/kapacitet som uppföljningsobjekt.,En utbildningsaktivitet eller resurs i sig.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.09,D7,institutionellt utfall,"Förändring i strukturer, rutiner eller institutionella relationer.",En styrgrupps existens.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.10,D7,samhälleligt utfall,Förändring på samhälls-/systemnivå; avsikt och evidensstatus separat.,Individutfall eller aktivitet utan kollektiv förändring.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.11,D7,partnerskapsutfall,Förändring/kvalitet i samverkan som uppföljningsobjekt.,Att parter möts eller lämnar rapport utan utfallsobjekt.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.12,D7,behovsuppföljning,Uppföljning av behov eller förändring av behovsbild.,Enbart aktivitets-/resultatrapport.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D7.13,D7,rapportering,"Skyldighet eller process att lämna uppgifter, ekonomi eller rapport.",Enbart mål eller visat utfall.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D7.14,D7,utvärderingsförfarande,"Metod, tidpunkt eller ansvar för uppföljning/utvärdering.",Utfallsnivå utan procedur.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D8.01,D8,IOP-definition,Uttrycklig definition eller kriterier för IOP i texten.,Enbart rubrik eller IOP-namn; D8.15.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.02,D8,val av IOP,Angiven motivering till varför IOP väljs framför annan form.,Enbart att avtalet kallas IOP.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.03,D8,bidrag,Avtalets positionering mot bidrag eller bidragsvillkor.,All monetär finansiering utan institutionell hänvisning.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.04,D8,upphandling,Avtalets uttryckliga upphandlings-/köptjänstpositionering.,Prestationstydlighet i sig; ingen juridisk slutsats.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.05,D8,statsstöd,Uttrycklig statsstödsposition eller relevans enligt text.,Icke-ekonomisk verksamhet utan statsstödshänvisning; kontrollera källa.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.06,D8,allmännytta,Allmännytta som institutionell princip/kriterium.,Allmänt mål om samhällsnytta utan institutionell kontext.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.07,D8,offentlig kompetens,Textens hänvisning till offentlig kompetens eller kommunalrättslig ram.,Enbart offentlig medverkan.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.08,D8,rättspraxis,Uttrycklig hänvisning till domstolsavgörande.,Rättslig partsutsaga utan avgörande.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.09,D8,nationell vägledning,"Hänvisning till nationell utredning, riktlinje eller vägledning.",Avtalsklausul utan extern nationell källa.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.10,D8,lokala riktlinjer,Hänvisning till regional/lokal policy eller riktlinje.,Nationell lag eller eget avtal.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.11,D8,självständighet,Uttrycklig institutionell självständighet/oberoende.,Enbart eget driftansvar eller kompletterande funktion.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.12,D8,offentligrättsligt ansvar,Uttrycklig gräns/ansvar för offentlig uppgift eller myndighetsutövning.,Föreningens driftansvar i sig.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.13,D8,rättsliga överväganden,"Textens rättsliga villkor, förbehåll eller partsbedömning; ingen extern legal slutsats.",Enbart värdegrund utan rättslig innebörd.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.14,D8,tillämplig lag vid tillkomst,Lagrum som texten åberopar; normdatum och verifieringsstatus separat.,Antagen faktisk tillämplighet utan rättslig kontroll.,0.1_retained_id,REVIEW_CANDIDATE_G1_HOLD
+D8.15,D8,institutionell beteckning,Dokumentets egen benämning av avtals-/samverkansform.,Uttrycklig IOP-definition som ersättning för D8.01; kan samexistera.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D8.16,D8,integritet och sekretess,"Angivna sekretess-, dataskydds- eller samtyckesvillkor.",Allmän insyn utan integritetsbegränsning.,1.0_new,REVIEW_CANDIDATE_G1_HOLD
+D8.17,D8,samverkansprincip,"Uttrycklig värdegrund eller institutionell samverkansprincip, exempelvis tillit eller behovsstyrning.","Belagd beslutskompetens, juridisk efterlevnad eller faktisk praktik.",1.0_new,REVIEW_CANDIDATE_G1_HOLD

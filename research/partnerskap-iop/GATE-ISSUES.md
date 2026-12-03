@@ -32,4 +32,15 @@ WP02 execution closed with issues. Prior GI-01–08 remain in force; these addit
 | GI-10 | Evidence units, candidate term labels, exact E1 clause boundaries and visual/OCR-dependent passages | Reopen publisher originals, verify exact passage spans and locators, distinguish E1 quotation from E2/E3 and resolve compound-unit segmentation; full clause library remains gated. No verbatim extracts or unapproved derivatives in public Git. WP03/G1 and full RefA/G2 as applicable. |
 | GI-11 | Source-specific date, role/governance, amount and placeholder ambiguities identified in private audit | Resolve via original/official decision or preserve AM/UN with documented reason; no assumed executed status or silently corrected values. Impacts affected coding only; G1/G2 as relevant. |
 
-Private archive contains scope-specific audit and calibration IDs, with a verified checksum in [WP02 closure](pilot/WP02-CLOSURE.md). No private storage locator or analysis data published. WP03 may be opened; G1/G2 remain HOLD.
+Private archive contains scope-specific audit and calibration IDs, with a verified checksum in [WP02 closure](pilot/WP02-CLOSURE.md). No private storage locator or analysis data published. WP03 subsequently closed with issues; G1/G2 remain HOLD.
+
+## WP03 disposition — 2026-12-03
+
+| ID | Status | Remaining resolution |
+|---|---|---|
+| GI-09 | OPEN | First-coder calibration and recoding complete, blind package prepared. Actual independent review 0/4; align units, reconcile disagreements, confirm or revise codebook, recode as needed; Director G1 decision. |
+| GI-10 | OPEN — partly mitigated | All publisher documents reopened as text; lexical audit and E2 component distinctions complete. Exact E1 spans and clause/actor attribution, visual/OCR verification and complete clause library remain unverified. |
+| GI-11 | OPEN — partly mitigated | Source-specific audit preserves ambiguity and unknowns. Some document identities clarified; unresolved execution/status, dates, roles, governance, amounts and placeholders remain source-specific. Obtain authoritative evidence or retain AM/UN with documented limits. |
+| GI-12 | OPEN | Core structural burden measured by assertions only; no timed independent coding. Run actual independent Core workload trial and assess feasibility before G1. |
+
+Prior GI-01–08 remain in force. [WP03 closure](pilot/WP03-CLOSURE.md), [QA](pilot/WP03-QA-RECEIPT.json), [review procedure](pilot/WP03-INDEPENDENT-REVIEW.md). No simulated review, public empirical release or approval.
