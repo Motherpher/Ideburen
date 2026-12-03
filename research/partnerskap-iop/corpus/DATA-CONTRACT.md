@@ -1,6 +1,6 @@
 # Proposed IOP Corpus data contract
 
-No populated corpus or schema migration authorized yet. Source authority stays in [manifests/source_registry_v1.csv](../../../manifests/source_registry_v1.csv), with existing source_v1 schema, HARP and rights status. Store source IDs as foreign keys. Do not add a competing source registry.
+This proposed contract implements the design of [IOP-AF 1.0](../framework/IOP-AF-v1.0.md); no populated corpus or schema migration has been authorized or performed yet. Source authority stays in [manifests/source_registry_v1.csv](../../../manifests/source_registry_v1.csv), with existing source_v1 schema, HARP and rights status. Store source IDs as foreign keys. Do not add a competing source registry.
 
 Grain: U1 IOP partnership; U2 agreement version; U3 document/appendix (canonical source ID); U4 section; U5 meaning-bearing passage; U6 coding assertion; U7 relation. Separate versions from unique partnerships and avoid counting repeated references as separate agreements. Many-to-many relationships require join records.
 

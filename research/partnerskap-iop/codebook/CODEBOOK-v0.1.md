@@ -1,5 +1,7 @@
 # Draft codebook 0.1 — not for production coding
 
+This provisional pilot codebook belongs to [IOP-AF 1.0](../framework/IOP-AF-v1.0.md). Framework version and codebook version are independent; G1 remains HOLD.
+
 Each row below is a provisional search family, not an empirically verified occurrence. Definitions, inclusion/exclusion, negative examples and decision rules must be developed and approved at G1. Preserve original terms separately from normalized codes.
 
 | Domain | Ordered provisional codes (01 onward) |

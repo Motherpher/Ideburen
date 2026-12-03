@@ -1,15 +1,15 @@
 # Partnerskap IOP — Status
 
-2026-12-03. Establishment authorized; analytical execution not authorized. IOP-AF 0.1 is a draft based on prior workroom design, not an empirically validated framework.
+2026-12-03. Director instruction establishes IOP-AF 1.0 as approved design baseline. G0 PASS. Empirical validation remains outstanding; no analysis has been started. The next work package is IOP-WP01, followed by pilot and calibration. This decision does not start those work packages.
 
 | Work package | Deliverable | Status |
 |---|---|---|
-| IOP-WP00 | Scope, framework and draft codebook | Draft established |
-| IOP-G0 | Review and approve framework for pilot | HOLD |
+| IOP-WP00 | Scope, framework and draft codebook | Framework 1.0 established; pilot codebook 0.1 |
+| IOP-G0 | Approve framework design baseline | PASS — 2026-12-03 |
 | IOP-WP01 | Source reconciliation, version deduplication and HARP verification | Not started |
 | IOP-WP02 | Heterogeneous pilot, 12–15 agreements | Not started |
 | IOP-WP03 | Independent double coding, reconciliation, codebook calibration | Not started |
-| IOP-G1 | Approve IOP-AF 1.0 and freeze codebook | HOLD |
+| IOP-G1 | Validate framework through pilot; approve calibrated codebook for production | HOLD |
 | IOP-WP04 | National Core analysis | Not started |
 | IOP-WP05 | Extended institutional analysis | Not started |
 | IOP-WP06 | Comparative synthesis and outputs | Not started |
