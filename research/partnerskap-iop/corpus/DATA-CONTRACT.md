@@ -1,6 +1,6 @@
 # Proposed IOP Corpus data contract
 
-This proposed contract implements the design of [IOP-AF 1.0](../framework/IOP-AF-v1.0.md); no populated corpus or schema migration has been authorized or performed yet. Source authority stays in [manifests/source_registry_v1.csv](../../../manifests/source_registry_v1.csv), with existing source_v1 schema, HARP and rights status. Store source IDs as foreign keys. Do not add a competing source registry.
+This proposed contract implements the design of [IOP-AF 1.0](../framework/IOP-AF-v1.0.md); WP01 checkpoint 01 has established a discovery-only candidate index and canonical source metadata links; no production corpus or schema migration has been performed. Source authority stays in [manifests/source_registry_v1.csv](../../../manifests/source_registry_v1.csv), with existing source_v1 schema, HARP and rights status. Store source IDs as foreign keys. Do not add a competing source registry.
 
 Grain: U1 IOP partnership; U2 agreement version; U3 document/appendix (canonical source ID); U4 section; U5 meaning-bearing passage; U6 coding assertion; U7 relation. Separate versions from unique partnerships and avoid counting repeated references as separate agreements. Many-to-many relationships require join records.
 
@@ -10,4 +10,4 @@ Proposed logical registers: M01 IOP master; M02 source linkage (not independent 
 
 Coding record fields: IOP-ID, VERSION-ID, DOC-ID/source_id, SECTION-ID, TEXT-ID, page/paragraph locator, original passage, original term, normalized term, domain/code, actor, normative function, abstraction, related codes, interpretation, evidence status, alternatives, reviewer status, codebook version. Relation records identify subject, predicate, object, source passage and evidence status. No unverified data is zero.
 
-Original files, private storage IDs, unapproved extracts and raw staging remain outside public Git. Publication of any verbatim clause or derivative requires rights/privacy review and authorization. Source links are discovery until checked; verify source authenticity, extraction accuracy, comparability and redistribution separately. Link access dates and Harvard references after verification. No source rows imported at initialization.
+Original files, private storage IDs, unapproved extracts and raw staging remain outside public Git. Publication of any verbatim clause or derivative requires rights/privacy review and authorization. Source links are discovery until checked; verify source authenticity, extraction accuracy, comparability and redistribution separately. Link access dates and Harvard references after verification. See [checkpoint 01](WP01-CHECKPOINT-01.md) for registered candidate sources. Candidate IDs are not validated IOP/version IDs.

@@ -18,5 +18,9 @@ National, sector- and actor-independent comparative analysis of the language, de
 ## Architecture and boundaries
 Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../docs/HARP.md), [source registry](../../docs/WP03_SOURCE_REGISTRY.md) and [licensing](../../docs/LICENSING.md). Original files and restricted staging remain outside public Git, in authorized storage. Source IDs reference the canonical manifest; IOP-specific partner/version/clause IDs are relational extensions, not competing source records. No organization-specific negotiation documents or identifiable client data are admitted. Organization-specific application is separate and not part of this national research work area.
 
+## WP01 source discovery
+- [Checkpoint 01](corpus/WP01-CHECKPOINT-01.md) — 106 candidate entries; source metadata, not approved agreements.
+- [Candidate index](corpus/candidate-index-v0.1.csv) · [Reconciliation](corpus/RECONCILIATION.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
+
 ## Planned products (not yet created)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
