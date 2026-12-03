@@ -1,0 +1,4 @@
+# G1 — PASS
+2026-12-04. Director instruction: APPROVE G1 – Fastställ IOP-AF 1.0 och Codebook 1.0 för fortsatt intern analys. Registrera G1 PASS och exekvera IOP-WP04 fullt ut enligt fastställt WP-protokoll.
+
+Authority: explicit user decision in Barnombudet work conversation. Baseline: commit 43f353f42fd610efc8494f7f41988c5a2cae454b; internal acceptance CI run 47231686266 passed. IOP-AF 1.0 and Codebook 1.0 approved for internal analysis. No external reviewer, handoff, timed coding requirement or Drive technical storage. Evidence-use restrictions in [decision record](G1-DECISION-RECORD.md) remain. G1 is method approval, not independent review, whole-corpus certification, legal validity or national representativeness. G2 and parent release gates remain HOLD. WP04 authorized; subsequent WPs follow dependencies.

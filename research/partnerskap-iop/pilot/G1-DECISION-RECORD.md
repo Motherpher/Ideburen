@@ -1,5 +1,5 @@
 # G1 — internal acceptance decision record
-2026-12-04. **Internal audit completed with evidence limits. Recommendation: PASS for method, subject to Director approval. Current G1 HOLD_PENDING_DIRECTOR. G2 HOLD.** No external reviewer, handoff, timing requirement or Google Drive technical upload.
+2026-12-04. **Internal audit completed with evidence limits. Recommendation: PASS for method, subject to Director approval. Historical audit recommendation; subsequent G1 PASS recorded in approval. G2 HOLD.** No external reviewer, handoff, timing requirement or Google Drive technical upload.
 
 ## Acceptance against revised protocol
 | Criterion | Audit result |
@@ -20,4 +20,4 @@ GI-10/11 remain source-level issues, with no external dependency. They need not 
 Private/user-facing audit package delivered as conversation attachment, not uploaded to Drive or published in public Git. SHA-256 and counts in [receipt](G1-QA-RECEIPT.json). Prior empirical archives remain historical; current public repo carries only permissible method/QA metadata. No new empirical public release.
 
 ## Proposed authorization
-Approve IOP-AF 1.0 and Codebook 1.0 for internal WP04 Core coding under the evidence-use restrictions above. Do not approve national representativeness, all pilot assertions, executed legal validity or publication. WP05 and WP06 remain subject to relevant work-package dependencies. G2 HOLD. Director decision: **NOT YET RECORDED**.
+Approve IOP-AF 1.0 and Codebook 1.0 for internal WP04 Core coding under the evidence-use restrictions above. Do not approve national representativeness, all pilot assertions, executed legal validity or publication. WP05 and WP06 remain subject to relevant work-package dependencies. G2 HOLD. Director decision: **PASS, 2026-12-04**; see [approval](G1-APPROVAL.md).

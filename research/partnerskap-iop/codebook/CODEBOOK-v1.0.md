@@ -1,6 +1,6 @@
 # IOP Codebook 1.0
 
-**Metodversion 1.0 – färdigställd för intern acceptansrevision. EJ G1-GODKÄND.** 2026-12-03. Underordnad IOP-AF 1.0 (oförändrat). Ersätter kodschema 0.1 för reviderad intern pilotkodning, inte för nationell produktion. Ingen oberoende granskning har simulerats. Den normativa metodkonstruktionen är originalarbete; den privata empiriska tillämpningen får inte offentliggöras innan gällande gate.
+**Metodversion 1.0 – G1-GODKÄND för intern analys.** 2026-12-03. Underordnad IOP-AF 1.0 (oförändrat). Ersätter kodschema 0.1 för reviderad intern pilotkodning, godkänd för intern Core-produktion under evidensbegränsningarna. Ingen oberoende granskning har simulerats. Den normativa metodkonstruktionen är originalarbete; den privata empiriska tillämpningen får inte offentliggöras innan gällande gate.
 
 ## Kodregister och principer
 
@@ -63,8 +63,10 @@ D1: B1–B5 kan samexistera; B0/UN när otillräckligt. Behovsgrund: deltagaruts
 2. För enskild kod: identifiera referent, kontrollera inklusion och negativ avgränsning, notera modalitet, aktör, evidensstatus. Tillåt multikodning av olika fenomen men inte dubblering av samma påstående.
 3. Vid osäkerhet: behåll alternativ och UN/AM/CO; dokumentera eventuell ny kod som kandidat med motexempel. Inga tysta ändringar.
 4. Intern källbaserad kontroll av segmentering, kodval och avgränsningar; dokumentera ändringar och osäkerheter. Ingen extern kodare eller blind överlämning krävs.
-5. Ingen frekvensanalys utan denominators, mall-/versionskontroll och urvalskritik. G1 kräver intern källbaserad acceptansrevision och Director-acceptans. G2 kräver full RefA, käll-/rättighets- och integritetsrevision samt publiceringsbeslut. Denna kodbok är fryst metodversion, inte bevis på genomförd G1.
+5. Ingen frekvensanalys utan denominators, mall-/versionskontroll och urvalskritik. G1 kräver intern källbaserad acceptansrevision och Director-acceptans. G2 kräver full RefA, käll-/rättighets- och integritetsrevision samt publiceringsbeslut. G1-beslutet avser metoden, inte full empirisk verifiering.
 
 2026-12-04: granskningsproceduren reviderad enligt Director. Kod-ID:n och operationella regler oförändrade.
 
 **G1-revision 2026-12-04:** Tidigare pilotkodningar är inte automatiskt godkända sakpåståenden. Använd endast källkontrollerat påstående inom belagd omfattning, bevara osäkerhet, och kontrollera preliminär kodning mot original innan den används i verifierade resultat eller frekvenser. Ingen härledd aktörs- eller normativ attribution enbart från sammansatt föräldraenhet. Se [beslutsunderlag](../pilot/G1-DECISION-RECORD.md). Inga kod-ID:n ändrade.
+
+Director-godkännande 2026-12-04: [G1 PASS](../pilot/G1-APPROVAL.md). G2 HOLD.

@@ -1,7 +1,7 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 FÄRDIG MED ISSUES (14 internal S2 scopes first-coded) / WP03 FÄRDIG MED ISSUES / G1 HOLD.
+**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 FÄRDIG MED ISSUES (14 internal S2 scopes first-coded) / WP03 FÄRDIG MED ISSUES / G1 PASS (internal method).
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
@@ -11,7 +11,7 @@ National, sector- and actor-independent comparative analysis of the language, de
 - [IOP-AF v1.0 — approved design baseline](framework/IOP-AF-v1.0.md)
 - [Version decision](framework/VERSION-DECISION-1.0.md)
 - [IOP-AF v0.1 — historical draft](framework/IOP-AF-v0.1.md)
-- [Codebook 1.0 — review candidate, G1 HOLD](codebook/CODEBOOK-v1.0.md) · [machine-readable rules](codebook/CODEBOOK-v1.0.csv) · [historical pilot baseline 0.1](codebook/CODEBOOK-v0.1.md)
+- [Codebook 1.0 — review candidate, G1 PASS (internal method)](codebook/CODEBOOK-v1.0.md) · [machine-readable rules](codebook/CODEBOOK-v1.0.csv) · [historical pilot baseline 0.1](codebook/CODEBOOK-v0.1.md)
 - [Data and source contract](corpus/DATA-CONTRACT.md)
 - [Validation protocol](framework/VALIDATION.md)
 
@@ -33,7 +33,7 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 
 ## WP03 calibration — closed with issues
 - [Closure](pilot/WP03-CLOSURE.md) · [Acceptance](pilot/WP03-ACCEPTANCE.md) · [QA receipt](pilot/WP03-QA-RECEIPT.json) · [Internal acceptance procedure](pilot/G1-INTERNAL-ACCEPTANCE.md).
-- First-coder calibration completed; 120-code review candidate. Internal acceptance pending; G1/G2 HOLD. No external reviewer required.
+- First-coder calibration completed; 120-code review candidate. Internal acceptance approved; G1 PASS / G2 HOLD. No external reviewer required.
 
 ## Planned products (not yet created for production)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
@@ -43,4 +43,6 @@ IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construct
 **Storage and review decision (2026-12-04):** No code or technical packages in Google Drive. External review and blind handoff requirements withdrawn. See current validation protocol; historical receipts are not current instructions.
 
 ## G1 internal acceptance
-[Decision record](pilot/G1-DECISION-RECORD.md) · [QA receipt](pilot/G1-QA-RECEIPT.json). Method recommended for internal production with claim-level evidence limits; Director decision pending. No external review or Drive technical storage.
+[Decision record](pilot/G1-DECISION-RECORD.md) · [QA receipt](pilot/G1-QA-RECEIPT.json). Method recommended for internal production with claim-level evidence limits; Director approved 2026-12-04. No external review or Drive technical storage.
+
+Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execution authorized. Historical audit text describes earlier state.

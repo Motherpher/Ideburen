@@ -51,3 +51,6 @@ Prior GI-01–08 remain in force. [WP03 closure](pilot/WP03-CLOSURE.md), [QA](pi
 - GI-10: OPEN, evidence-specific; 46 targeted units checked, 89 assertions scope-limited, 2 excluded, 478 prior assertions provisional; no exact E1 spans. Use only verified scope; candidates and unresolved attribution excluded from verified claims. Not a blanket method blocker if Director accepts restricted use.
 - GI-11: OPEN, evidence-specific; distinguish source wording, ambiguity and actual execution. Preserve AM/PA/UN or exclude unsupported claims. Not a blanket method blocker with restricted use.
 - GI-09/12: CLOSED by requirement withdrawal, unchanged. GI-01–08 remain where applicable. G1 recommendation only; G2 unchanged. [Current decision record](pilot/G1-DECISION-RECORD.md).
+
+## G1 decision — 2026-12-04
+G1 PASS by Director instruction. GI-10/11 remain evidence-specific, not blanket blockers. GI-06 retains G2 source/status/rights requirements. GI-09/12 withdrawn. No public release authorized.

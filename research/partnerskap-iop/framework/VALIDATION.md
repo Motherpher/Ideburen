@@ -10,3 +10,5 @@ G1 criteria:
 6. Record acceptance results and remaining issues. Director approval of production method remains a decision gate. G1 is not independent validation; do not claim inter-rater reliability. Full RefA, rights, privacy and publication authorization remain G2 requirements.
 
 No code, scripts, machine-readable codebooks or technical archives in Google Drive. Repository holds methods, scripts and permitted metadata; restricted empirical staging stays outside public Git, with user-facing analytical deliverables available directly. Do not upload unpublished extracts or personal data. Historical commits and QA receipts record prior work, not current requirements. See [internal acceptance procedure](../pilot/G1-INTERNAL-ACCEPTANCE.md).
+
+**G1 PASS — 2026-12-04.** Director approved internal analysis under evidence-use restrictions. See [approval](../pilot/G1-APPROVAL.md). No independent reliability or G2 approval claimed.
