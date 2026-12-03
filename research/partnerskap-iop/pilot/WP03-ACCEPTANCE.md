@@ -16,3 +16,5 @@
 | RefA / rights / privacy / release | HOLD, G2 |
 
 **Execution status FÄRDIG MED ISSUES** does not imply empirical acceptance. No independent reliability or production readiness claim. See [closure](WP03-CLOSURE.md).
+
+**2026-12-04 supersession notice:** Historical execution record only. External coder, blind review, handoff and timing requirements withdrawn; GI-09/12 closed by requirement withdrawal. Current procedure: [G1 internal acceptance](G1-INTERNAL-ACCEPTANCE.md). Previously uploaded technical Drive archives moved to Trash; historical receipts do not assert current Drive availability. G1/G2 unchanged pending applicable acceptance.

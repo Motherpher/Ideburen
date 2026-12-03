@@ -11,7 +11,7 @@ National, sector- and actor-independent comparative analysis of the language, de
 - [IOP-AF v1.0 — approved design baseline](framework/IOP-AF-v1.0.md)
 - [Version decision](framework/VERSION-DECISION-1.0.md)
 - [IOP-AF v0.1 — historical draft](framework/IOP-AF-v0.1.md)
-- [Codebook 1.0 — review candidate, G1 HOLD](codebook/CODEBOOK-v1.0.md) · [machine-readable rules](codebook/CODEBOOK-v1.0.csv) · [historical blind baseline 0.1](codebook/CODEBOOK-v0.1.md)
+- [Codebook 1.0 — review candidate, G1 HOLD](codebook/CODEBOOK-v1.0.md) · [machine-readable rules](codebook/CODEBOOK-v1.0.csv) · [historical pilot baseline 0.1](codebook/CODEBOOK-v0.1.md)
 - [Data and source contract](corpus/DATA-CONTRACT.md)
 - [Validation protocol](framework/VALIDATION.md)
 
@@ -28,14 +28,16 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 - [WP01 closure](corpus/WP01-CLOSURE.md) · [Gate issues](GATE-ISSUES.md) · [WP status protocol](WORK-PACKAGE-PROTOCOL.md).
 
 ## WP02 pilot — closed
-- [Closure](pilot/WP02-CLOSURE.md) · [Acceptance](pilot/WP02-ACCEPTANCE.md) · [QA receipt](pilot/WP02-QA-RECEIPT.json) · [WP03 handoff](pilot/WP03-HANDOFF.md).
+- [Closure](pilot/WP02-CLOSURE.md) · [Acceptance](pilot/WP02-ACCEPTANCE.md) · [QA receipt](pilot/WP02-QA-RECEIPT.json) · [G1 internal acceptance](pilot/G1-INTERNAL-ACCEPTANCE.md).
 - First coding completed for all 14 pilot cases; private archive checksum verified. No public source-derived outputs or release approval. WP03 subsequently closed with issues; G1/G2 HOLD.
 
 ## WP03 calibration — closed with issues
-- [Closure](pilot/WP03-CLOSURE.md) · [Acceptance](pilot/WP03-ACCEPTANCE.md) · [QA receipt](pilot/WP03-QA-RECEIPT.json) · [Independent review procedure](pilot/WP03-INDEPENDENT-REVIEW.md).
-- First-coder calibration completed; 120-code review candidate. Independent review 0/4. G1/G2 HOLD. Empirical data retained privately.
+- [Closure](pilot/WP03-CLOSURE.md) · [Acceptance](pilot/WP03-ACCEPTANCE.md) · [QA receipt](pilot/WP03-QA-RECEIPT.json) · [Internal acceptance procedure](pilot/G1-INTERNAL-ACCEPTANCE.md).
+- First-coder calibration completed; 120-code review candidate. Internal acceptance pending; G1/G2 HOLD. No external reviewer required.
 
 ## Planned products (not yet created for production)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.
 
 **Source access:** [Direct reading protocol](corpus/ORIGINALS-PROTOCOL.md) is authoritative for IOP. Local document acquisition is optional when publisher originals are reliably readable. HARP and publication gates unchanged.
+
+**Storage and review decision (2026-12-04):** No code or technical packages in Google Drive. External review and blind handoff requirements withdrawn. See current validation protocol; historical receipts are not current instructions.

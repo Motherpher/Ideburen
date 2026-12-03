@@ -18,5 +18,7 @@ Stored in authorized private Google Drive; file metadata confirmed owner-only vi
 Technical validation: archive test, unique text/code IDs, source/version foreign keys, code vocabulary, 14 unique pilot scopes, 112 reviewed case-domains, all 15 qualitative axes per case, separate annex and historical versions. The checksum receipt and a validator describe technical integrity, not empirical agreement.
 
 ## Acceptance and gates
-[Acceptance](WP02-ACCEPTANCE.md) · [Gate issues](../GATE-ISSUES.md) · [WP03 handoff](WP03-HANDOFF.md).
+[Acceptance](WP02-ACCEPTANCE.md) · [Gate issues](../GATE-ISSUES.md) · [WP03 handoff](G1-INTERNAL-ACCEPTANCE.md).
 WP02 execution closed. GI-09–11 capture remaining independent calibration, exact clause/locator verification and source-specific ambiguities; GI-06/08 carry forward. WP03 EJ PÅBÖRJAD; independent review may start using the private handoff. No production coding before G1, no release before G2. Parent repository work packages unchanged.
+
+**2026-12-04 supersession notice:** Historical execution record only. External coder, blind review, handoff and timing requirements withdrawn; GI-09/12 closed by requirement withdrawal. Current procedure: [G1 internal acceptance](G1-INTERNAL-ACCEPTANCE.md). Previously uploaded technical Drive archives moved to Trash; historical receipts do not assert current Drive availability. G1/G2 unchanged pending applicable acceptance.

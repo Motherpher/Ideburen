@@ -1,6 +1,6 @@
 # IOP Analytical Framework (IOP-AF) 1.0
 
-**Status: approved design baseline (G0 PASS), 2026-12-03.** Supersedes [0.1](IOP-AF-v0.1.md). Framework approval is not empirical validation. Pilot calibration and production authorization (G1) remain pending. The [pilot codebook](../codebook/CODEBOOK-v0.1.md) is provisional and separately versioned. No source analysis or publication has been performed or authorized by this version-setting decision alone. The purpose is to investigate how IOPs are constructed, not to rank them or impose a preferred organization-specific design.
+**Status: approved design baseline (G0 PASS), 2026-12-03.** Supersedes [0.1](IOP-AF-v0.1.md). Framework approval is not empirical validation. Pilot calibration and production authorization (G1) remain pending. The [Codebook 1.0](../codebook/CODEBOOK-v1.0.md) is separately versioned; G1 uses internal source-based acceptance. No source analysis or publication has been performed or authorized by this version-setting decision alone. The purpose is to investigate how IOPs are constructed, not to rank them or impose a preferred organization-specific design.
 
 ## Method and research questions
 Combine qualitative content analysis (manifest/latent), semantic and functional document analysis, institutional analysis and cross-case comparison. Deductive dimensions are prompts, not exhaustive categories; inductive codes and abductive alternative explanations remain open. Five layers: L1 terminology; L2 semantics; L3 function; L4 institutions; L5 system construction. Preserve distinctions between source statements, normalization, interpretation and synthesis. No inference from documents alone to real practice.
@@ -44,3 +44,5 @@ Pius System Codex 5.0, Appendix O; repository HARP protocol. These references ar
 
 ## Version and change control
 The 1.0 baseline fixes scope, research questions, eight domains, evidence separation, comparison principles and deliverables. Candidate categories, role families, abstraction levels and axes are hypotheses and may be refined by documented pilot findings. Any material framework change requires a new version and Director approval; codebook refinements are versioned separately. G1 is an empirical acceptance gate, not a repeat of G0. See [validation protocol](VALIDATION.md), [version decision](VERSION-DECISION-1.0.md) and [data contract](../corpus/DATA-CONTRACT.md).
+
+2026-12-04: Director revised validation procedure, not analytical domains. No external coder or handoff required.

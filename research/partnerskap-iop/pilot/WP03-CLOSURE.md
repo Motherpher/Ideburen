@@ -17,4 +17,6 @@ Both archive files are retained in authorized owner-only storage; size and SHA-2
 
 ## Remaining acceptance
 
-[Acceptance](WP03-ACCEPTANCE.md) and [independent review procedure](WP03-INDEPENDENT-REVIEW.md). GI-09 remains open; GI-10/11 partially mitigated; GI-12 added for measured Core workload. Earlier GI-01–08 unchanged. G1 requires actual independent review, reconciliation and Director approval; G2 additionally requires source-specific RefA, rights, privacy and authorization. WP04–06 remain EJ PÅBÖRJAD. No public research release or organization-specific application.
+[Acceptance](WP03-ACCEPTANCE.md) and [independent review procedure](G1-INTERNAL-ACCEPTANCE.md). GI-09 remains open; GI-10/11 partially mitigated; GI-12 added for measured Core workload. Earlier GI-01–08 unchanged. G1 requires actual independent review, reconciliation and Director approval; G2 additionally requires source-specific RefA, rights, privacy and authorization. WP04–06 remain EJ PÅBÖRJAD. No public research release or organization-specific application.
+
+**2026-12-04 supersession notice:** Historical execution record only. External coder, blind review, handoff and timing requirements withdrawn; GI-09/12 closed by requirement withdrawal. Current procedure: [G1 internal acceptance](G1-INTERNAL-ACCEPTANCE.md). Previously uploaded technical Drive archives moved to Trash; historical receipts do not assert current Drive availability. G1/G2 unchanged pending applicable acceptance.

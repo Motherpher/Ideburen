@@ -8,7 +8,7 @@ WP01 is closed with issues, not accepted as a completely validated national corp
 | GI-03 | Register or decision lead only | Context/discovery only; locate actual agreement, appendix and published/decided status before admission. |
 | GI-04 | Proposal/decision dossiers — complete approved agreement review outstanding | 13 Uppsala proposal dossiers, Göteborg proposal and Linköping conditional decision protocol source-type checked; exact final agreement status and full text not validated. Verify decision and applicable approved text; do not treat as access failure. |
 | GI-05 | Legacy inventory identity and coverage | 133 reconstructed labels/slots dispositioned, but exact old source export and version identity not verified; reconcile originals, remaining geographies and context references. |
-| GI-06 | Independent review, execution status and release rights | Internal S2 text-only admission is not S1 execution proof or full RefA. WP02 may code public text as text; unresolved passages/status explicitly marked. Independent second coder at WP03/G1; full source-specific RefA, rights, privacy and approval before G2. |
+| GI-06 | Independent review, execution status and release rights | Internal S2 text-only admission is not S1 execution proof or full RefA. WP02 may code public text as text; unresolved passages/status explicitly marked. Internal source-based acceptance at G1; full source-specific RefA, rights, privacy and approval before G2. |
 | GI-07 | Unresolved version/partnership relations and dates | Do not merge ambiguous families; compare authoritative originals/decisions, resolve RF-SISU and Red Cross dates, Barnombudet municipal vs regional status. |
 | GI-08 | Sample coverage | Pilot covers 3 authorities with concentration in Helsingborg. No national representativeness. Broaden verified corpus for WP04 and stratify/report coverage; state and additional geography not established. |
 
@@ -22,13 +22,13 @@ WP01 is closed with issues, not accepted as a completely validated national corp
 - GI-07: [version relations](corpus/version-relations-wp01.csv) and [historical reconciliation](corpus/RECONCILIATION.md).
 - GI-08: [pilot manifest](pilot/PILOT-MANIFEST-v0.2.csv).
 
-GI-01–05/07–08 do not block pilot work on the 14 admitted distinct S2 texts. They block claims dependent on excluded sources or corpus completeness. GI-06 retains G1/G2 HOLD until applicable independent validation and approval.
+GI-01–05/07–08 do not block pilot work on the 14 admitted distinct S2 texts. They block claims dependent on excluded sources or corpus completeness. GI-06 retains G1/G2 HOLD until applicable internal acceptance and approval.
 ## WP02 gate issues — 2026-12-03
 WP02 execution closed with issues. Prior GI-01–08 remain in force; these additions do not waive them.
 
 | ID | Affected scope | Resolution / gate |
 |---|---|---|
-| GI-09 | All first-coder pilot assertions; four selected independent-coding cases; 14 calibration candidates | WP03 independent human/second coder segmentation, disagreement log, versioned revised codebook, recoding and Director acceptance. G1 HOLD until empirically validated. First-coder self-check is not independent. |
+| GI-09 | WITHDRAWN | External review and blind handoff requirement removed by Director 2026-12-04. No independent review claimed. |
 | GI-10 | Evidence units, candidate term labels, exact E1 clause boundaries and visual/OCR-dependent passages | Reopen publisher originals, verify exact passage spans and locators, distinguish E1 quotation from E2/E3 and resolve compound-unit segmentation; full clause library remains gated. No verbatim extracts or unapproved derivatives in public Git. WP03/G1 and full RefA/G2 as applicable. |
 | GI-11 | Source-specific date, role/governance, amount and placeholder ambiguities identified in private audit | Resolve via original/official decision or preserve AM/UN with documented reason; no assumed executed status or silently corrected values. Impacts affected coding only; G1/G2 as relevant. |
 
@@ -38,9 +38,11 @@ Private archive contains scope-specific audit and calibration IDs, with a verifi
 
 | ID | Status | Remaining resolution |
 |---|---|---|
-| GI-09 | OPEN | First-coder calibration and recoding complete, blind package prepared. Actual independent review 0/4; align units, reconcile disagreements, confirm or revise codebook, recode as needed; Director G1 decision. |
+| GI-09 | CLOSED — requirement withdrawn | Internal calibration retained; external review no longer required. |
 | GI-10 | OPEN — partly mitigated | All publisher documents reopened as text; lexical audit and E2 component distinctions complete. Exact E1 spans and clause/actor attribution, visual/OCR verification and complete clause library remain unverified. |
 | GI-11 | OPEN — partly mitigated | Source-specific audit preserves ambiguity and unknowns. Some document identities clarified; unresolved execution/status, dates, roles, governance, amounts and placeholders remain source-specific. Obtain authoritative evidence or retain AM/UN with documented limits. |
-| GI-12 | OPEN | Core structural burden measured by assertions only; no timed independent coding. Run actual independent Core workload trial and assess feasibility before G1. |
+| GI-12 | CLOSED — requirement withdrawn | No mandatory timed Core trial. |
 
-Prior GI-01–08 remain in force. [WP03 closure](pilot/WP03-CLOSURE.md), [QA](pilot/WP03-QA-RECEIPT.json), [review procedure](pilot/WP03-INDEPENDENT-REVIEW.md). No simulated review, public empirical release or approval.
+Prior GI-01–08 remain in force. [WP03 closure](pilot/WP03-CLOSURE.md), [QA](pilot/WP03-QA-RECEIPT.json), [internal acceptance](pilot/G1-INTERNAL-ACCEPTANCE.md). No simulated review, public empirical release or approval.
+
+2026-12-04: GI-10/11 remain evidence-specific, not external-review dependencies. G1 internal acceptance only. G2 unchanged.

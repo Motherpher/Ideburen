@@ -17,3 +17,5 @@
 | Production framework acceptance | G1 HOLD |
 
 **WP02 FÄRDIG MED ISSUES.** No active WP left at closure; WP03 EJ PÅBÖRJAD. See [closure](WP02-CLOSURE.md).
+
+**2026-12-04 supersession notice:** Historical execution record only. External coder, blind review, handoff and timing requirements withdrawn; GI-09/12 closed by requirement withdrawal. Current procedure: [G1 internal acceptance](G1-INTERNAL-ACCEPTANCE.md). Previously uploaded technical Drive archives moved to Trash; historical receipts do not assert current Drive availability. G1/G2 unchanged pending applicable acceptance.
