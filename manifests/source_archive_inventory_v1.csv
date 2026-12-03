@@ -67,21 +67,21 @@ iop_sk_013,public_web,IOP source discovery,Psoriasisförbundet i Skåne,public U
 iop_sk_014,public_web,IOP source discovery,Föreningen SHEDO,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_hb_index,public_web,IOP source discovery,Samverkan – IOP-avtal,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_hb_001,public_web,IOP source discovery,Gatulaget / Hittarps IK,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_002,public_web,IOP source discovery,Helsingborgs Kvinnojour – ungdomsjour,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_003,public_web,IOP source discovery,Skåne Stadsmission – Hemlösas hus,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_004,public_web,IOP source discovery,OV Helsingborg,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_hb_002,public_web,IOP source discovery,Helsingborgs Kvinnojour – ungdomsjour,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_003,public_web,IOP source discovery,Skåne Stadsmission – Hemlösas hus,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_004,public_web,IOP source discovery,OV Helsingborg,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_hb_005,public_web,IOP source discovery,Tryggare Sverige – brottsförebyggande arbete barn och unga,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_006,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_007,public_web,IOP source discovery,Helsingborgs Kvinnojour – stöd till våldsutsatta,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_008,public_web,IOP source discovery,Frälsningsarmén,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_hb_006,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_007,public_web,IOP source discovery,Helsingborgs Kvinnojour – stöd till våldsutsatta,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_008,public_web,IOP source discovery,Frälsningsarmén,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_hb_009,public_web,IOP source discovery,Planteringen – Helsingborgshem / RF-SISU / Rädda Barnen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_010,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_011,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_012,public_web,IOP source discovery,Verdandi Söder – Kämpen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_hb_010,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_011,public_web,IOP source discovery,Pingstkyrkan Corner,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
+iop_hb_012,public_web,IOP source discovery,Verdandi Söder – Kämpen,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_hb_013,public_web,IOP source discovery,Stiftelsen Tryggare Sverige – säkerhet och trygghet,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_hb_014,public_web,IOP source discovery,Vorta Drom,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_hb_015,public_web,IOP source discovery,Planteringen – Helsingborgshem / RF-SISU / Rädda Barnen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_hb_016,public_web,IOP source discovery,Reko,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_hb_016,public_web,IOP source discovery,Reko,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_uk_index,public_web,IOP source discovery,Idéburet offentligt partnerskap,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_uk_001,public_web,IOP source discovery,FUB-gården Tallkrogen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_uk_002,public_web,IOP source discovery,Fyrisgården,public URL in canonical source registry,,not_computed,not_archived_or_full_read
@@ -98,22 +98,22 @@ iop_uk_012,public_web,IOP source discovery,Uppsala rödakorskrets,public URL in 
 iop_uk_013,public_web,IOP source discovery,Uppsala Stadsmission,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_tr_index,public_web,IOP source discovery,Idéburet offentligt partnerskap (IOP),public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_tr_001,public_web,IOP source discovery,Brottsofferjouren Söderslätt,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_tr_002,public_web,IOP source discovery,Föräldraföreningen mot narkotika,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_tr_002,public_web,IOP source discovery,Föräldraföreningen mot narkotika,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_tr_003,public_web,IOP source discovery,Kvinnojouren Söderslätt,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_tr_004,public_web,IOP source discovery,Trelleborgs FF,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_tr_004,public_web,IOP source discovery,Trelleborgs FF,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_um_index,public_web,IOP source discovery,Idéburet offentligt partnerskap (IOP),public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_lu_index,public_web,IOP source discovery,Lunds kommuns samarbete med idéburen sektor,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_index,public_web,IOP source discovery,Västra Götalandsregionens överenskommelser med den idéburna sektorn,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_001,public_web,IOP source discovery,Barn som anhöriga inom hälso- och sjukvård,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_vg_002,public_web,IOP source discovery,Brottsofferjourerna i Västra Götaland,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_vg_002,public_web,IOP source discovery,Brottsofferjourerna i Västra Götaland,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_vg_003,public_web,IOP source discovery,Göteborgs stadsmission,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_vg_004,public_web,IOP source discovery,Kraftens hus,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_vg_004,public_web,IOP source discovery,Kraftens hus,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_vg_008,public_web,IOP source discovery,SHEDO,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_009,public_web,IOP source discovery,Skyddsvärnet i Göteborg,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_012,public_web,IOP source discovery,Svenska Röda Korset – behandlingscenter Göteborg,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_013,public_web,IOP source discovery,Svenska Röda Korset – behandlingscenter Skövde,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_014,public_web,IOP source discovery,Svenska Röda Korset – behandlingscenter Restad gård,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_vg_kraftens_bilaga,public_web,IOP source discovery,Kraftens hus – ekonomisk bilaga,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_vg_kraftens_bilaga,public_web,IOP source discovery,Kraftens hus – ekonomisk bilaga,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_st_index,public_web,IOP source discovery,Idéburet offentligt partnerskap,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_jk_index,public_web,IOP source discovery,Samverkan med föreningar och organisationer genom IOP,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_ka_index,public_web,IOP source discovery,Bidrag och stöd till föreningar – IOP,public URL in canonical source registry,,not_computed,not_archived_or_full_read
@@ -142,7 +142,17 @@ iop_vg_010,public_web,IOP source discovery,Suicide Zero,public URL in canonical 
 iop_vg_011,public_web,IOP source discovery,Svenska Kyrkan i Borås / Kraftens hus Sjuhärad,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_015,public_web,IOP source discovery,Svenska Röda Korset / Rosengrenska stiftelsen,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_016,public_web,IOP source discovery,Svenska Sjöräddningssällskapet,public URL in canonical source registry,,not_computed,not_archived_or_full_read
-iop_vg_017,public_web,IOP source discovery,Västra Götalands Parasportförbund,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_vg_017,public_web,IOP source discovery,Västra Götalands Parasportförbund,public URL in canonical source registry,,not_computed,direct_text_read_no_local_binary
 iop_vg_018,public_web,IOP source discovery,Ågrenska AB (svb) – familjevistelser,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_019,public_web,IOP source discovery,Ågrenska AB (svb) – vuxenvistelser,public URL in canonical source registry,,not_computed,not_archived_or_full_read
 iop_vg_020,public_web,IOP source discovery,Ågrenska AB (svb) – Centrum för sällsynta diagnoser Väst,public URL in canonical source registry,,not_computed,not_archived_or_full_read
+iop_uk_fyris_dossier,public_web,public publisher,Överenskommelse om idéburet offentligt partnerskap med Fyrisgården 2024–2027,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_uk_studie_dossier,public_web,public publisher,Överenskommelse om IOP med Studiefrämjandet Mälardalen 2026–2028,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_sou201956,public_web,public publisher,Idéburen välfärd SOU 2019:56,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_souguide,public_web,public publisher,Idéburet offentligt partnerskap – vägledning,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_boras,public_web,public publisher,IOP – idéburet offentligt partnerskap,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_sundsvall,public_web,public publisher,IOP-avtal,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_varmland,public_web,public publisher,Idéburet offentligt partnerskap,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_vasteras,public_web,public publisher,Idéburet offentligt partnerskap,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_stockholm_20260609,public_web,public publisher,Socialnämndens möte 9 juni 2026,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_ctx_stockholm_20260611,public_web,public publisher,Enskede-Årsta-Vantörs stadsdelsnämnd möte 11 juni 2026,public URL in canonical manifest,,not_computed,not_acquired_direct_reading

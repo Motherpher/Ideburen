@@ -1,7 +1,7 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 approved / G0 PASS / WP01 ACTIVE (direct reading) / WP02 PREPARED (awaiting source admission) / G1 HOLD.
+**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 EJ PÅBÖRJAD (13 internal S2 scopes admitted) / G1 HOLD.
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
@@ -20,10 +20,12 @@ Reuse the repository's [architecture](../../docs/ARCHITECTURE.md), [HARP](../../
 
 ## WP01 source discovery
 - [Checkpoint 01](corpus/WP01-CHECKPOINT-01.md) — 106 candidate entries; source metadata, not approved agreements.
-- [Candidate index 0.2](corpus/candidate-index-v0.2.csv) · [Reconciliation](corpus/RECONCILIATION.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
+- [Candidate index 0.3](corpus/candidate-index-v0.3.csv) · [Reconciliation](corpus/RECONCILIATION.md) · [Acceptance](corpus/WP01-ACCEPTANCE.md).
 
 - [Checkpoint 02](corpus/WP01-CHECKPOINT-02.md) — 11 additional locators resolved; original-source review pending.
-- [WP02 shortlist](pilot/PILOT-SHORTLIST-v0.1.csv) — provisional, no admitted candidates.
+- [WP02 manifest](pilot/PILOT-MANIFEST-v0.2.csv) — 13 distinct admitted S2 text scopes.
+
+- [WP01 closure](corpus/WP01-CLOSURE.md) · [Gate issues](GATE-ISSUES.md) · [WP status protocol](WORK-PACKAGE-PROTOCOL.md).
 
 ## Planned products (not yet created)
 IOP Corpus, Lexicon, Needs Taxonomy, Operational Taxonomy, Role Atlas, Construction Atlas, Clause Library, Design Principles and Comparative Report. Publication requires applicable HARP, rights, privacy and Director authorization. No release blockers in the parent repository are waived.

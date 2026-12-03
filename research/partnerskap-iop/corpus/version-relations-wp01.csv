@@ -1,0 +1,11 @@
+relation_id,from_id,to_id,relation,status,evidence_or_issue
+VR-01,IOP-C-HB-011,IOP-C-HB-010,same_family_distinct_version,VERIFIED_TEXT,Corner continuity explicitly described; 2024 Jan–Jun version not located
+VR-02,IOP-C-HB-010,IOP-C-HB-006,same_family_distinct_version,VERIFIED_TEXT,Same parties and operation; 2025–27 continuation
+VR-03,IOP-C-HB-012,IOP-C-HB-011,separate_partnership_same_template,VERIFIED_TEXT,Verdandi Kämpen versus Pingstkyrkan Corner
+VR-04,IOP-C-HB-002,IOP-C-HB-007,separate_scope_same_actors,VERIFIED_TEXT,Youth support 2026–29 vs general support 2025–28; distinct scopes
+VR-05,IOP-C-VG-004,iop_vg_kraftens_bilaga,has_appendix,VERIFIED_TEXT,OSN 2026-00304 both; filename docket not authoritative
+VR-06,IOP-C-HB-009,IOP-C-HB-015,possible_version_relation,UNRESOLVED,GI-07
+VR-07,IOP-C-HB-005,IOP-C-HB-013,possible_version_relation,UNRESOLVED,GI-07
+VR-08,IOP-C-GO-002,IOP-C-GO-003,possible_version_relation,UNRESOLVED,GI-07
+VR-09,IOP-C-LI-001,IOP-C-LI-002,possible_version_relation,UNRESOLVED,GI-07
+VR-10,IOP-C-VG-011,IOP-C-VG-004,possible_predecessor,UNRESOLVED,GI-07

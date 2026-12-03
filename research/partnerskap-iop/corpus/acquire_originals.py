@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 ROOT = Path(__file__).resolve().parents[3]
-INDEX = ROOT / "research/partnerskap-iop/corpus/candidate-index-v0.2.csv"
+INDEX = ROOT / "research/partnerskap-iop/corpus/candidate-index-v0.3.csv"
 SOURCES = ROOT / "manifests/source_registry_v1.csv"
 MAX_BYTES = 50 * 1024 * 1024
 HOSTS = {"media.helsingborg.se", "mellanarkiv-offentlig.vgregion.se",
