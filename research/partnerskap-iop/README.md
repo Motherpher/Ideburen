@@ -52,3 +52,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## R01 — consolidated issue resolution
 [Closure](resolution/R01-CLOSURE.md) · [Acceptance](resolution/R01-ACCEPTANCE.md) · [QA](resolution/R01-QA-RECEIPT.json) · [Current issues](resolution/issue-disposition-r01.csv). Revised private Core 45 profiles / 229 assertions; 15 primary scopes unchanged. G1 PASS; G2 HOLD; WP05 not started. No Drive technical storage.
+
+## WP05 — Extended institutional analysis
+[Closure](extended/WP05-CLOSURE.md) · [Acceptance](extended/WP05-ACCEPTANCE.md) · [QA](extended/WP05-QA-RECEIPT.json). 20 profiles / 269 scoped assertions; private conversation attachment, no public empirical release. WP06 not started. G1 PASS; G2 HOLD.

@@ -61,3 +61,6 @@ Director G1 PASS (internal method). IOP-WP04 FÄRDIG MED ISSUES; [closure](resea
 
 ### IOP-R01
 [Consolidated resolution](research/partnerskap-iop/resolution/R01-CLOSURE.md) closed with issues; G1 PASS, G2 HOLD. No parent release-gate change.
+
+### IOP-WP05
+[Extended institutional analysis](research/partnerskap-iop/extended/WP05-CLOSURE.md) closed with issues; G1 PASS, G2 HOLD. No parent release-gate change.

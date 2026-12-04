@@ -10,7 +10,7 @@
 | IOP-WP03 | Internal coding revision and calibration | FÄRDIG MED ISSUES — R01 preserved G1 dispositions; Codebook 1.0; source precision issues remain |
 | IOP-G1 | Internal source-based method acceptance | PASS — Director approval, 2026-12-04 |
 | IOP-WP04 | National Core analysis | FÄRDIG MED ISSUES — R01 revised to 45 profiles, 229 scoped assertions, 15 primary scopes |
-| IOP-WP05 | Extended institutional analysis | EJ PÅBÖRJAD |
+| IOP-WP05 | Extended institutional analysis | FÄRDIG MED ISSUES — 20 profiles, 21 documents, 269 scoped assertions |
 | IOP-WP06 | Comparative synthesis and outputs | EJ PÅBÖRJAD |
 | IOP-G2 | Application/publication authorization | HOLD |
 
@@ -37,3 +37,6 @@ Core internal analysis delivered. 106 baseline candidate dispositions, 15 primar
 
 ## R01 closure — 2026-12-04
 IOP-R01 FÄRDIG MED ISSUES. R01.1–5 executed within evidenced scope. [Closure](resolution/R01-CLOSURE.md), [acceptance](resolution/R01-ACCEPTANCE.md), [current issues](resolution/issue-disposition-r01.csv), [QA](resolution/R01-QA-RECEIPT.json). No status upgrade where evidence incomplete. G1 PASS; G2 HOLD. WP05–06 EJ PÅBÖRJAD. Previous WP04 CI passed run 47234952363. No Drive uploads.
+
+## WP05 closure — 2026-12-04
+D4–D8 completed within selected Extended scope. 15 primary scopes, 5 contrast/version profiles and 1 dependent annex. 269 assertions, 100 domain cells, 200 qualitative comparison cells, 20 coherence memos, 18 change mechanisms, 134 Core navigation links. [Closure](extended/WP05-CLOSURE.md) · [Acceptance](extended/WP05-ACCEPTANCE.md) · [QA](extended/WP05-QA-RECEIPT.json). G1 PASS, G2 HOLD; WP06 EJ PÅBÖRJAD. Earlier source issues remain scoped. No Drive upload or external dependencies.

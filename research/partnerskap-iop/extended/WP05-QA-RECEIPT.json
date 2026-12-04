@@ -1,0 +1,57 @@
+{
+  "wp": "IOP-WP05",
+  "date": "2026-12-04",
+  "execution_status": "COMPLETED_WITH_ISSUES",
+  "g1": "PASS",
+  "g2": "HOLD",
+  "r01_archive_sha256": "7345986cc818adc908782a1ce14c5f53c70a599d512a99c59988abe32c3a8cbd",
+  "r01_profiles": 45,
+  "selected_profiles": 20,
+  "core_only_profiles": 25,
+  "selected_source_documents": 21,
+  "primary_families": 15,
+  "primary_authorities": 4,
+  "group_profiles": {
+    "A": 15,
+    "V": 2,
+    "B": 1,
+    "C": 2
+  },
+  "assertions": 269,
+  "assertions_by_group": {
+    "A": 206,
+    "ANNEX": 4,
+    "V": 17,
+    "B": 15,
+    "C": 27
+  },
+  "assertions_by_domain": {
+    "D4": 51,
+    "D5": 65,
+    "D6": 74,
+    "D7": 38,
+    "D8": 41
+  },
+  "observed_extended_codes": 51,
+  "extended_code_count": 71,
+  "domain_cells": 100,
+  "comparison_cells": 200,
+  "coherence_memos": 20,
+  "change_mechanism_records": 18,
+  "core_navigation_links": 134,
+  "exact_e1_spans": 0,
+  "drive_uploads": 0,
+  "status_counts": {
+    "EX": 263,
+    "AM": 5,
+    "PA": 1
+  },
+  "archive": {
+    "name": "IOP-WP05_Internal_Extended_v1.0.zip",
+    "sha256": "0f005082f81e6252f40f11799cfe7b778c78e54515693de6e385940df109beea",
+    "bytes": 86051,
+    "files": 21,
+    "storage": "conversation attachment only"
+  },
+  "limitations": "Scoped first-source E2 coding; no full RefA, national population inference, complete legal or execution verification."
+}

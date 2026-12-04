@@ -60,3 +60,6 @@ GI-01 partly mitigated: SK-011 read and admitted as S2 text, SK-002 visually rea
 
 ## Current R01 disposition — 2026-12-04
 The current per-issue register is [issue-disposition-r01.csv](resolution/issue-disposition-r01.csv); earlier issue lists are historical, not current candidate-level dispositions. [Candidate dispositions](resolution/candidate-disposition-r01.csv). R01 FÄRDIG MED ISSUES; G1 PASS, G2 HOLD. GI-09/12 remain withdrawn; all other issues remain scoped to evidence, coverage or G2. No external dependencies introduced.
+
+## WP05 disposition — 2026-12-04
+GI-01/02: NSPH primary text recovered for this reading; Nätverket main text visually reviewed, follow-up annex remains absent. GI-03/04/07/08: no promotion of proposal/partial sources; 15 primary families and four authorities unchanged; historical NSPH extension after 2025 not verified. GI-10/11: 269 scoped E2 assertions; no exact E1 spans; brackets in dates/amounts, invalid reporting date and conditional renewal language remain source-specific uncertainty. GI-06: full RefA, legal execution status and publication/rights remain unresolved at G2. GI-09/12 withdrawn. WP05 FÄRDIG MED ISSUES. No new general gate. [Acceptance](extended/WP05-ACCEPTANCE.md).
