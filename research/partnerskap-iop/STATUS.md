@@ -62,3 +62,5 @@ Internal v0.2 receipt: 208 domain cells (127 PA, 81 UN); 390 comparison-axis cel
 
 ## POP checkpoint v0.3 — 2026-12-04
 21 additional scoped-readable versions, 19 earlier conversational additions matched; six still pending text checks. Working count 114 before full version reconciliation, including unresolved Koncensus cross-authority relation. 50 baseline rows unresolved; two new blocked body locators and five context leads. No final population or losses, no full new codebook profile certified, no requests sent. [Checkpoint](population/CHECKPOINT-v0.3.md). Prior CI passed; G2-B HOLD.
+
+Internal v0.3 analysis receipt: two first-pass 120-rule screens; 240 cells (105 PA/135 UN), 30 preliminary comparison cells. Full accepted new profiles: 0. Archive checksum in v0.3 JSON.

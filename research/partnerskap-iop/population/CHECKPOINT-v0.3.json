@@ -20,7 +20,22 @@
   "source_metadata_added": 26,
   "analysis": {
     "fully_verified_new_codebook_profiles": 0,
-    "full_population_analysis_complete": false
+    "full_population_analysis_complete": false,
+    "first_rule_screening_versions": 2,
+    "code_rules_per_version": 120,
+    "rule_cells": 240,
+    "rule_pa": 105,
+    "rule_un": 135,
+    "axis_cells": 30,
+    "axis_pa": 30,
+    "internal_archive": {
+      "name": "IOP_POP01-09_checkpoint_v0.3_internal.zip",
+      "sha256": "6247c2fd4fb441634f9e8fbe25636466b70d66e3a0f4b845f3d14cddbbbf5c8f",
+      "file_count": 4,
+      "zip_crc_pass": true,
+      "storage": "private conversation attachment; verified in working container; not committed"
+    },
+    "scope": "First-coder scoped rule screening; not completed assertion-level coding, CAL-01–14 attributes or fully accepted profiles. No E1/ND or legal validation."
   },
   "visual": {
     "source_page_confirmed": 1,

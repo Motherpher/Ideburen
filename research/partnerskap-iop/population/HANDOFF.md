@@ -14,3 +14,5 @@ Canonical methods, workflow state and public source locators live in Git. The pr
 | QA.json, README.md, build.py, finish.py, famna_2_24.txt, famna_25_69.txt | Private extraction and audit material |
 
 Resume from the private archive and canonical registry, not from claims in prior conversation alone. Reconcile earlier 33 reported additions and baseline 52 unresolved rows. Prioritize recoverable bundles and targeted search across all actors; prepare and track requests separately. No instruction to send external mail is inferred from this repository update. Add checkpoint receipts and evidence status for each completed pass, preserve existing IDs, and do not overwrite historical WP closures. Update source registry and archive inventory together. Re-run structural tests; keep actual source validation separate from CI.
+
+Additional private checkpoint v0.3 archive: `IOP_POP01-09_checkpoint_v0.3_internal.zip` (rule matrix, comparison axes, QA and README); checksum in [v0.3 receipt](CHECKPOINT-v0.3.json). No raw empirical coding in Git.
