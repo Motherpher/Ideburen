@@ -1,6 +1,6 @@
 # Partnerskap IOP — Status
 
-**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.5](population/CHECKPOINT-v0.5.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
+**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.6](population/CHECKPOINT-v0.6.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
 2026-12-03. [WP status protocol](WORK-PACKAGE-PROTOCOL.md). G0 design baseline approved, IOP-AF 1.0 unchanged.
 
 | WP / gate | Deliverable | Status |
@@ -70,3 +70,6 @@ Internal v0.3 analysis receipt: two first-pass 120-rule screens; 240 cells (105 
 
 ## POP checkpoint v0.5 — 2026-12-04
 134 working readable records before full version reconciliation (+8); one prior version linked, four context leads; 50 baseline exact-version unresolved (two scope links), three prior reported additions pending. Prior CI passed. No new full profiles or final exclusions. G2-B HOLD. [Checkpoint](population/CHECKPOINT-v0.5.md).
+
+## POP checkpoint v0.6 — 2026-12-04
+143 working readable records before full version reconciliation (+9); three alternate pending body locators, one inaccessible new locator, two regional context routes. 50 baseline exact-version unresolved; three previous additions pending. No new full profiles or final exclusions. G2-B HOLD. [Checkpoint](population/CHECKPOINT-v0.6.md).

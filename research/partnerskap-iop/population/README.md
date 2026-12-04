@@ -1,12 +1,12 @@
 # POP01–09 — national IOP population programme
 
-**Current checkpoint:** 2026-12-04 · v0.5 · research unfinished; no active background execution. Director scope: total investigation of every identified readable agreement version, not a strategic sample. G1 PASS; G2-A PASS for previously authorized bounded application; G2-B HOLD. No additional universal method gate.
+**Current checkpoint:** 2026-12-04 · v0.6 · research unfinished; no active background execution. Director scope: total investigation of every identified readable agreement version, not a strategic sample. G1 PASS; G2-A PASS for previously authorized bounded application; G2-B HOLD. No additional universal method gate.
 
 ## Start here
 - [Programme and acceptance](PROGRAMME.md) — streams, dependencies and work packages.
-- [Checkpoint and counts](CHECKPOINT-v0.5.md) — historical references, actual coverage and archive receipt.
-- [Machine-readable checkpoint](CHECKPOINT-v0.5.json) · [work register](WORK-REGISTER.csv) · [open issues](OPEN-ISSUES.csv).
-- [Source link bridge v0.5](SOURCE-LINKS-v0.5.csv) — foreign keys into the single canonical source registry, not a second registry.
+- [Checkpoint and counts](CHECKPOINT-v0.6.md) — historical references, actual coverage and archive receipt.
+- [Machine-readable checkpoint](CHECKPOINT-v0.6.json) · [work register](WORK-REGISTER.csv) · [open issues](OPEN-ISSUES.csv).
+- [Source link bridge v0.6](SOURCE-LINKS-v0.6.csv) — foreign keys into the single canonical source registry, not a second registry.
 - [Population scope](../corpus/POPULATION-SCOPE.md) · [framework](../framework/IOP-AF-v1.0.md) · [codebook](../codebook/CODEBOOK-v1.0.md).
 - [Internal storage and resume procedure](HANDOFF.md).
 
@@ -19,3 +19,5 @@ Prior checkpoint: [v0.2](CHECKPOINT-v0.2.md) · [source bridge v0.2](SOURCE-LINK
 Prior checkpoint: [v0.3](CHECKPOINT-v0.3.md) · [source bridge v0.3](SOURCE-LINKS-v0.3.csv).
 
 Prior checkpoint: [v0.4](CHECKPOINT-v0.4.md) · [source bridge v0.4](SOURCE-LINKS-v0.4.csv).
+
+Prior checkpoint: [v0.5](CHECKPOINT-v0.5.md) · [source bridge v0.5](SOURCE-LINKS-v0.5.csv).
