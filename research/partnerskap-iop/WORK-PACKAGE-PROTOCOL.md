@@ -13,3 +13,6 @@ Never leave a finished execution turn as ACTIVE, PARTIAL or PREPARED. Open execu
 
 ## POP01–09 extension (Director instruction 2026-12-04)
 The above closure protocol governs historical WP00–06/R01 execution passes. For POP01–09 distinguish closed/checkpointed execution passes from the unfinished national programme. A checkpoint may show partial programme acceptance without claiming an active or background run. Record each unfinished acceptance criterion in [POP open issues](population/OPEN-ISSUES.csv); independent work continues in later authorized passes. Do not close the whole POP programme merely because a chat pass ended. No new universal gate.
+
+## Director pause — 2026-12-04
+POP01–09 acquisition stopped at v0.6; [freeze v1.0](population/FREEZE-v1.0.md) records PAUSED_WITH_OPEN_ISSUES. This is neither completed acceptance nor abandonment/exclusion of unreadable candidates. Report refresh is a distinct deliverable. No automatic background run, external transmission or new gate.

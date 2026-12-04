@@ -1,0 +1,25 @@
+{
+  "report_id": "IOP-RAPPORT-v2.0",
+  "date": "2026-12-04",
+  "artifact_filename": "IOP_Analysrapport_2.0_Barnombudet.docx",
+  "sha256": "d993fe9f770a1b0b9fff1a487c590f2599a810264661e1a3b66db353f8a10aea",
+  "bytes": 59141,
+  "rendered_pages": 15,
+  "source_freeze_commit": "3d83b0b8d49bb5aed905aa44c69451a537246655",
+  "population_checkpoint": "v0.6",
+  "readable_working_records": 143,
+  "distinct_canonical_source_ids": 142,
+  "documented_scoped_screens": 78,
+  "without_structured_screen": 65,
+  "full_population_accepted": false,
+  "full_RefA_complete": false,
+  "release": "G2-B HOLD",
+  "storage": "private conversation attachment; not public Git",
+  "public_companion": "IOP-RAPPORT-v2.0-STATUS.md",
+  "limitations": [
+    "WP06 original private synthesis archive unavailable; historical QA receipt only",
+    "Available POP v0.1–v0.3 archives verified",
+    "No new fully accepted profiles; no final national denominator",
+    "No public empirical publication"
+  ]
+}

@@ -1,8 +1,9 @@
 # POP01–09 — national IOP population programme
 
-**Current checkpoint:** 2026-12-04 · v0.6 · research unfinished; no active background execution. Director scope: total investigation of every identified readable agreement version, not a strategic sample. G1 PASS; G2-A PASS for previously authorized bounded application; G2-B HOLD. No additional universal method gate.
+**Current checkpoint:** 2026-12-04 · v0.6 · acquisition paused by Director; research incomplete; no active background execution. Director scope: total investigation of every identified readable agreement version, not a strategic sample. G1 PASS; G2-A PASS for previously authorized bounded application; G2-B HOLD. No additional universal method gate.
 
 ## Start here
+- [Population freeze v1.0](FREEZE-v1.0.md) · [143 readable working records](READABLE-REGISTER-v0.6.csv) · [112 baseline dispositions](BASELINE-RECONCILIATION-v0.6.csv) · [report 2.0](../reports/README.md).
 - [Programme and acceptance](PROGRAMME.md) — streams, dependencies and work packages.
 - [Checkpoint and counts](CHECKPOINT-v0.6.md) — historical references, actual coverage and archive receipt.
 - [Machine-readable checkpoint](CHECKPOINT-v0.6.json) · [work register](WORK-REGISTER.csv) · [open issues](OPEN-ISSUES.csv).

@@ -16,3 +16,6 @@ Internal product inventory, 2026-12-04. Product contents are in the private conv
 All are delivered internal with limits, not publication-approved. See [QA receipt](WP06-QA-RECEIPT.json) and [G2 decision preparation](G2-DECISION-PREPARATION.md).
 
 **Current authorization (2026-12-04):** all nine products approved for bounded internal organization-specific application under [G2-A](G2-A-APPROVAL.md). External publication remains HOLD. Evidence limitations unchanged.
+
+## P09 report refresh 2.0 — 2026-12-04
+[Report 2.0 and receipt](../reports/README.md) integrates frozen population accounting, available scoped POP coding, historical WP06 QA and provisional D1–D8 / K01–K15 / RQ01–RQ12 synthesis. New hypotheses and principles are not claimed to reproduce inaccessible historical product text. P01–P08 and historical P09 acceptance preserved; no recertification of the complete population or change to G2-B HOLD.

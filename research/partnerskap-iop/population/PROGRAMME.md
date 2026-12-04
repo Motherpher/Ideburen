@@ -11,6 +11,8 @@ Director instruction: execute POP01–09 in parallel where dependencies permit; 
 
 ## Work packages and acceptance
 
+The table below records the original v0.1 design/checkpoint, not present coverage. Current states are in [WORK-REGISTER.csv](WORK-REGISTER.csv) and [freeze v1.0](FREEZE-v1.0.md). Further acquisition paused by Director on 2026-12-04; no active or scheduled execution. Reactivation requires user instruction.
+
 | WP | Work | Checkpoint state | Acceptance condition |
 |---|---|---|---|
 | POP01 | Famna original acquisition | Famna report + appendix text; request prepared | Raw collection and updated database sought; response or documented access outcome; no assumption of 745 files |

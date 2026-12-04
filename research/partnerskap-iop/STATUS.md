@@ -1,6 +1,6 @@
 # Partnerskap IOP — Status
 
-**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.6](population/CHECKPOINT-v0.6.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
+**Current: 2026-12-04 — POP01–09 paused with open issues at v0.6.** [Current programme](population/README.md) · [population freeze v1.0](population/FREEZE-v1.0.md) · [report 2.0](reports/README.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
 2026-12-03. [WP status protocol](WORK-PACKAGE-PROTOCOL.md). G0 design baseline approved, IOP-AF 1.0 unchanged.
 
 | WP / gate | Deliverable | Status |
@@ -73,3 +73,6 @@ Internal v0.3 analysis receipt: two first-pass 120-rule screens; 240 cells (105 
 
 ## POP checkpoint v0.6 — 2026-12-04
 143 working readable records before full version reconciliation (+9); three alternate pending body locators, one inaccessible new locator, two regional context routes. 50 baseline exact-version unresolved; three previous additions pending. No new full profiles or final exclusions. G2-B HOLD. [Checkpoint](population/CHECKPOINT-v0.6.md).
+
+## Director stop and report freeze — 2026-12-04
+Further acquisition stopped at checkpoint v0.6. 143 readable working records / 142 distinct canonical source IDs; 78 documented scoped screens, 65 without documented structured screen, no new fully accepted profiles. 50 baseline exact-version issues and three earlier additions unresolved. Programme acceptance incomplete; no active or background work. [Freeze](population/FREEZE-v1.0.md) · [updated report](reports/README.md). G2-B HOLD unchanged.

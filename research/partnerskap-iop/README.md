@@ -1,13 +1,13 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 / G0 PASS / G1 PASS / WP00–06 and R01 historically closed / POP01–09 programme unfinished (checkpoint v0.1) / G2-A PASS (bounded internal application) / G2-B HOLD (external publication).
+**Status:** IOP-AF 1.0 / G0 PASS / G1 PASS / WP00–06 and R01 historically closed / POP01–09 paused with open issues (checkpoint v0.6 / freeze v1.0) / G2-A PASS (bounded internal application) / G2-B HOLD (external publication).
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
 
 ## Current national population programme
-[POP01–09 workroom](population/README.md) · [programme](population/PROGRAMME.md) · [checkpoint](population/CHECKPOINT-v0.1.md) · [open issues](population/OPEN-ISSUES.csv). This is the current execution scope; earlier strategic Core/Extended selections remain historical.
+[POP01–09 workroom](population/README.md) · [programme](population/PROGRAMME.md) · [population freeze](population/FREEZE-v1.0.md) · [report 2.0](reports/README.md) · [open issues](population/OPEN-ISSUES.csv). This is the current execution scope; earlier strategic Core/Extended selections remain historical.
 
 ## Workroom
 - [Status and decision gates](STATUS.md)
@@ -67,3 +67,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## Full readable population
 [Population scope and readability inventory](corpus/POPULATION-SCOPE.md): all readable documents eligible; no strategic sampling. Historical repository baseline 60 readable records; [POP checkpoint](population/CHECKPOINT-v0.1.md) adds seven scoped documents (working minimum 67 pending full reconciliation), 622 register search rows and nationwide actor frames. Not a final unique partnership count or complete analysis.
+
+## Current governing checkpoint — Director freeze
+[Freeze v1.0](population/FREEZE-v1.0.md) supersedes previous population status counts. 143 readable working records, 142 distinct source IDs; 78 documented scoped screens, 65 without structured screen. 622 extracted national search rows remain candidate records. 50 baseline exact-version issues and 3 earlier additions pending. Acquisition stopped; no autonomous execution. [Report 2.0 and artifact receipt](reports/README.md). Historical entries above are not current execution instructions. G2-B HOLD.
