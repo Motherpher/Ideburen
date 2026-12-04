@@ -69,4 +69,7 @@ Director G1 PASS (internal method). IOP-WP04 FÄRDIG MED ISSUES; [closure](resea
 [Internal synthesis and knowledge products P01–P09](research/partnerskap-iop/synthesis/PRODUCT-REGISTER.md) delivered; [closure](research/partnerskap-iop/synthesis/WP06-CLOSURE.md). G1 PASS, G2 HOLD; no parent release-gate change.
 
 ### IOP current application decision
-[G2-A PASS](research/partnerskap-iop/synthesis/G2-A-APPROVAL.md): bounded internal organizational application of P01–P09 authorized. G2-B HOLD, parent release gates unchanged. All IOP work packages closed. WP05 and WP06 CI passed.
+[G2-A PASS](research/partnerskap-iop/synthesis/G2-A-APPROVAL.md): bounded internal organizational application of P01–P09 authorized. G2-B HOLD, parent release gates unchanged. Historical WP00–06 and R01 closed; national POP01–09 programme unfinished. WP05 and WP06 CI passed.
+
+### National IOP total investigation — POP01–09
+[Population programme](research/partnerskap-iop/population/README.md) is the current operational entry point. All identified readable versions are eligible for D1–D8 and K01–K15; no strategic subsample. [Checkpoint v0.1](research/partnerskap-iop/population/CHECKPOINT-v0.1.md) separates external reference counts, candidate search rows, readable documents, and analysis status. Historical IOP closures and G2-B HOLD are retained.

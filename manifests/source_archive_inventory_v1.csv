@@ -189,3 +189,23 @@ iop_population_vg_suicidezero_alt,public_web,IOP population access revision,"Sui
 iop_population_stockholm_convictus,public_web,IOP population access revision,Convictus – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
 iop_population_go_oscar,public_web,IOP population access revision,Frivilligcentralen Oscar – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
 iop_population_stockholm_dromstort,public_web,IOP population access revision,Drömstort – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_famna_report,public_web,IOP POP source discovery,501 lösningar – nationell IOP-kartläggning,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_famna_appendix,public_web,IOP POP source discovery,"IOP-sammanställning, appendix version 1",public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_scb_authorities,public_web,IOP POP source discovery,Myndighetsregistret,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_n001,public_web,IOP POP source discovery,"Malmö FF – Karriärakademin, avtalsförslag",public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n002,public_web,IOP POP source discovery,Stiftelsen Botildenborg – avtalsförslag,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n003,public_web,IOP POP source discovery,Brottsofferjouren Umeåregionen – mötesbok,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n004,public_web,IOP POP source discovery,Brottsofferjouren Stockholm-Gotland – trygghetsutskottets handlingar,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n005,public_web,IOP POP source discovery,Brottsofferjourer – huvudöverenskommelse,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n006,public_web,IOP POP source discovery,Friskvårdsklubben – avtalsförslag,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_n007,public_web,IOP POP source discovery,VIP – överenskommelse IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_a001,public_web,IOP POP source discovery,Brottsofferjouren Stockholm-Gotland – partsbilaga,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_a002,public_web,IOP POP source discovery,Brottsofferjouren Västerort – partsbilaga,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_a003,public_web,IOP POP source discovery,Brottsofferjouren Södra Stockholm – partsbilaga,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_pop_l001,public_web,IOP POP source discovery,IOP Kvinna – lokaliserat avtalsdokument,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l002,public_web,IOP POP source discovery,Avtalspaket IOP 2024,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l003,public_web,IOP POP source discovery,Avtalspaket IOP 2023,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l004,public_web,IOP POP source discovery,RF-SISU – meningsfull fritid Hisingen,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l005,public_web,IOP POP source discovery,Regionstyrelsen i korthet 25 augusti,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l006,public_web,IOP POP source discovery,Regionstyrelsen i korthet 10 november,public_original_url,,not_computed,metadata_review_only_no_local_binary
+iop_pop_l007,public_web,IOP POP source discovery,Aktuella idéburna offentliga partnerskap,public_original_url,,not_computed,metadata_review_only_no_local_binary

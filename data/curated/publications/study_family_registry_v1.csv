@@ -178,3 +178,23 @@ ref_iop_population_vg_suicidezero_alt,0,Västra Götalandsregionen,single_or_ref
 ref_iop_population_stockholm_convictus,0,Stockholms stad,single_or_reference
 ref_iop_population_go_oscar,0,Göteborgs Stad,single_or_reference
 ref_iop_population_stockholm_dromstort,0,Stockholms stad,single_or_reference
+ref_iop_pop_famna_report,0,Sverige,single_or_reference
+ref_iop_pop_famna_appendix,0,Sverige,single_or_reference
+ref_iop_pop_scb_authorities,0,Sverige,single_or_reference
+ref_iop_pop_n001,0,Malmö stad,single_or_reference
+ref_iop_pop_n002,0,Malmö stad,single_or_reference
+ref_iop_pop_n003,0,Umeå kommun,single_or_reference
+ref_iop_pop_n004,0,Upplands-Bro kommun,single_or_reference
+ref_iop_pop_n005,0,Stockholms stad,single_or_reference
+ref_iop_pop_n006,0,Göteborgs stad,single_or_reference
+ref_iop_pop_n007,0,Borås stad,single_or_reference
+ref_iop_pop_a001,0,Stockholms stad,single_or_reference
+ref_iop_pop_a002,0,Stockholms stad,single_or_reference
+ref_iop_pop_a003,0,Stockholms stad,single_or_reference
+ref_iop_pop_l001,0,Botkyrka / Arbetsförmedlingen,single_or_reference
+ref_iop_pop_l002,0,Göteborgs stad,single_or_reference
+ref_iop_pop_l003,0,Göteborgs stad,single_or_reference
+ref_iop_pop_l004,0,Göteborgs stad,single_or_reference
+ref_iop_pop_l005,0,Region Sörmland,single_or_reference
+ref_iop_pop_l006,0,Region Sörmland,single_or_reference
+ref_iop_pop_l007,0,Hudiksvalls kommun,single_or_reference

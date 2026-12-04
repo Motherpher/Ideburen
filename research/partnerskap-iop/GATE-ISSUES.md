@@ -69,3 +69,6 @@ GI-10 partly reduced: both prior unavailable NSPH terms verified visually and te
 
 ## G2-A decision — 2026-12-04
 [G2-A PASS](synthesis/G2-A-APPROVAL.md) for bounded internal organizational application. G2-B HOLD; GI-06 publication requirements and parent release gates unchanged. Other evidence-specific issues retained, GI-09/12 withdrawn. No automatic evidence upgrade or new general gate.
+
+## POP programme scoped issues — 2026-12-04
+See [POP issue register](population/OPEN-ISSUES.csv). GI-01/02/03/04/05/07/08 remain evidence-specific; under the Director's population correction partial agreement bodies are eligible, with unavailable fields explicitly marked, and proposals have a separate source class. POP issues are work/coverage issues, not new universal method gates. G2-B remains HOLD.

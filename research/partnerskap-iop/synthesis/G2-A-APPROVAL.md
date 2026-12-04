@@ -16,3 +16,5 @@ WP05 CI 47241081806 and WP06 CI 47242754597 verified successful.
 
 ## Status
 WP00–06 and R01 remain closed with their recorded acceptance status. No active work package. G2-A approval is effective; G2-B remains HOLD. No additional universal gate introduced.
+
+Historical decision preserved. Subsequent Director scope instruction establishes the unfinished [POP01–09 programme](../population/README.md) without extending G2-A to unverified new claims or changing G2-B HOLD.

@@ -1,4 +1,6 @@
 # Partnerskap IOP — Status
+
+**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.1](population/CHECKPOINT-v0.1.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
 2026-12-03. [WP status protocol](WORK-PACKAGE-PROTOCOL.md). G0 design baseline approved, IOP-AF 1.0 unchanged.
 
 | WP / gate | Deliverable | Status |
@@ -49,3 +51,6 @@ Director approved bounded internal organizational application of P01–P09. [G2-
 
 ## Population scope correction — 2026-12-04
 Director requires D1–D8 method application to 100% of readable identified agreement documents, no strategic exclusion. [Population scope](corpus/POPULATION-SCOPE.md) and [readability inventory](corpus/POPULATION-READABILITY-v1.0.csv): confirmed minimum 60 readable documents; 52 baseline candidate rows unresolved. No full coverage claim, G1/G2-A PASS, G2-B HOLD. Historical WP closures preserved.
+
+## POP checkpoint v0.1 — 2026-12-04
+Director authorized parallel POP01–09. 622 extracted Famna search rows (623 reported), 311 municipal/regional actor slots (21 targeted partial), 449 authority category count, 452 raw party labels, seven new scoped agreement bodies, three dependent annexes, seven unresolved leads, 56 preliminary E2/PA observations and zero fully verified new profiles. 33 earlier additions pending systematic reconciliation. Historical 60 readable remains the repo baseline; working minimum 67 before reconciliation, not final population. Programme unfinished, no active autonomous runtime. G1/G2-A PASS, G2-B HOLD. See population work register for per-WP acceptance and scoped issues.

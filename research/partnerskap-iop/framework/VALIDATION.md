@@ -14,3 +14,6 @@ No code, scripts, machine-readable codebooks or technical archives in Google Dri
 **G1 PASS — 2026-12-04.** Director approved internal analysis under evidence-use restrictions. See [approval](../pilot/G1-APPROVAL.md). No independent reliability or G2 approval claimed.
 
 **G2-A PASS — 2026-12-04.** See [Director approval](../synthesis/G2-A-APPROVAL.md). G2-B remains HOLD with applicable RefA, rights, privacy and release requirements. No new general method gate.
+
+## POP coverage control
+The Director's scope correction requires every readable agreement version to receive D1–D8/K01–K15 assessment and applicable code-rule review. A scoped domain observation is not full codebook acceptance. Use source-class and evidence-state distinctions for incomplete text; no strategic exclusion. See [POP programme](../population/PROGRAMME.md). No extra general gate.

@@ -1,0 +1,9 @@
+issue_id,affected_wp,status,issue,resolution
+POP-I01,POP01/07,OPEN,Raw Famna collection unavailable; zero requests sent,Obtain or log actual response; distinguish pending from refusal
+POP-I02,POP02,OPEN,622 extracted vs 623 reported; one period missing; two possible duplicate rows,Review source row boundaries visually; do not delete possible duplicates until identity verified
+POP-I03,POP03/04,OPEN,Only 21/311 actor posts targeted partial in checkpoint; 290 not individually verified,Record individual actor search outcomes across all 311
+POP-I04,POP05,OPEN,449 aggregate authority count only; other public actor universe not enumerated,Build individual source-based actor frame and disposition searches
+POP-I05,POP06,OPEN,452 labels are neither verified unique organizations nor exhaustive civil society,Normalize parties and extend discovery; record unresolved identities
+POP-I06,POP08,OPEN,52 baseline candidate rows unresolved; 33 earlier conversational additions need systematic reconciliation; 7 new pending leads,"Recover and compare source, family, version and annex relations; no final unreadability until documented attempts"
+POP-I07,POP08/09,OPEN,No original PDF saved in checkpoint; incomplete visual validation; 56 PA observations,Review relevant source spans and complete codebook/axis coverage; preserve UN/PA/AM
+POP-I08,POP09,OPEN,No final readable denominator or full-population analysis,Reconcile eligible version universe; track version-level completion; update synthesis only with evidenced coverage

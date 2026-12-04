@@ -1,0 +1,66 @@
+{
+  "checkpoint": "v0.1",
+  "date": "2026-12-04",
+  "execution_pass": "CHECKPOINT_RECORDED",
+  "programme_complete": false,
+  "background_execution": false,
+  "source_reference": {
+    "famna_2024_reported_collected_records": 745,
+    "famna_reported_partnerships": 623,
+    "brå_march_2026_approx_partnerships": 660,
+    "appendix_pages_retrieved": 70,
+    "appendix_pages_with_rows": 68,
+    "extracted_rows": 622,
+    "discrepancy": -1,
+    "possible_duplicate_rows": 2,
+    "missing_period_rows": 1
+  },
+  "actor_frame": {
+    "municipalities": 290,
+    "regions": 21,
+    "scb_authority_category_total": 449,
+    "historical_municipalities_with_matches": 170,
+    "historical_regions_with_matches": 15,
+    "targeted_partial_municipal_regional_posts": 21,
+    "not_individually_verified_municipal_regional_posts": 290,
+    "raw_party_labels": 452,
+    "additional_actor_universe_complete": false
+  },
+  "readability": {
+    "historical_repo_candidate_records": 112,
+    "historical_repo_readable_scoped": 60,
+    "historical_repo_unresolved": 52,
+    "new_scoped_agreement_documents": 7,
+    "new_dependent_annexes": 3,
+    "new_pending_leads": 7,
+    "previously_reported_additions_pending_reconciliation": 33,
+    "working_minimum_before_full_reconciliation": 67,
+    "final_readable_population": null,
+    "final_losses_new_pass": 0
+  },
+  "analysis": {
+    "preliminary_E2_PA_observations": 56,
+    "fully_verified_new_codebook_profiles": 0,
+    "full_population_analysis_complete": false
+  },
+  "requests_sent": 0,
+  "visual_pdf_review_complete": false,
+  "archive": {
+    "name": "IOP_POP01-09_checkpoint_v0.1.zip",
+    "sha256": "3775062321ba3a1bd37ceecbc7f7dd77d3271c4c372ba8784aa19a61df7ebdb2",
+    "file_count": 13,
+    "zip_crc_pass": true,
+    "storage": "private conversation attachment; verified in working container; not committed"
+  },
+  "governance": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2A": "PASS_BOUNDED_PRIOR_PRODUCTS",
+    "G2B": "HOLD",
+    "parent_release": "unchanged",
+    "raw_empirical_git": false,
+    "drive_upload": false
+  },
+  "public_source_locators": 20,
+  "new_canonical_source_metadata_records": 20
+}
