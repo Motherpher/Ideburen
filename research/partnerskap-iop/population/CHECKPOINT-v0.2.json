@@ -1,0 +1,45 @@
+{
+  "checkpoint": "v0.2",
+  "date": "2026-12-04",
+  "base_commit": "9357097398a52f552ef4000c7617952b6eb28ac5",
+  "programme_complete": false,
+  "background_execution": false,
+  "source_reference": {
+    "famna_extracted_rows": 622,
+    "famna_reported_partnerships": 623,
+    "discrepancy": -1
+  },
+  "readability": {
+    "prior_working_count": 67,
+    "baseline_recovery_attempts": 14,
+    "baseline_recovered_scoped": 2,
+    "baseline_unresolved_after_recovery": 50,
+    "new_scoped_agreement_versions": 24,
+    "new_distinct_official_source_locators_for_versions": 23,
+    "scoped_version_records_added_or_recovered": 26,
+    "earlier_reported_additions_matched": 8,
+    "earlier_reported_additions_still_pending_text_check": 25,
+    "working_count_before_full_reconciliation": 93,
+    "final_population": null,
+    "secondary_text_only": 2,
+    "new_pending_original_locators": 3,
+    "final_losses_new_pass": 0
+  },
+  "analysis": {
+    "full_codebook_profiles_newly_verified": 0,
+    "full_population_analysis_complete": false
+  },
+  "requests_sent": 0,
+  "source_metadata_added": 28,
+  "governance": {
+    "G1": "PASS",
+    "G2A": "PASS_BOUNDED_PRIOR_PRODUCTS",
+    "G2B": "HOLD",
+    "raw_empirical_git": false,
+    "drive_upload": false
+  },
+  "prior_ci": {
+    "run_id": "47253164700",
+    "conclusion": "success"
+  }
+}
