@@ -14,3 +14,6 @@ Research remains unfinished. No national census or full analysis asserted. Previ
 
 ## Acceptance
 POP01–09 remain open; G1 PASS and bounded prior G2-A PASS unchanged; G2-B HOLD. S2/S3 source class provisional as needed; text readability does not validate signatures or adopted versions. OCR/visual review and exact-span checks remain open, particularly VGR docket conflict. No full new 120-code profile certified. No final exclusions. No autonomous runtime. 
+
+## Internal analytical receipt
+26 versions × 8 domains = 208 cells (127 scoped E2/PA; 81 UN). 26 × 15 axes = 390 cells (94 scoped E3/PA across seven more closely examined versions; 296 UN). No full codebook profile certified; UN is not negative evidence. Private four-file archive verified by CRC, SHA-256 recorded in JSON. No raw empirical content committed. The earlier preliminary observations remain separately scoped.

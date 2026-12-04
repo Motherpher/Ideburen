@@ -27,7 +27,22 @@
   },
   "analysis": {
     "full_codebook_profiles_newly_verified": 0,
-    "full_population_analysis_complete": false
+    "full_population_analysis_complete": false,
+    "version_rows_preliminarily_reviewed": 26,
+    "domain_cells": 208,
+    "domain_pa": 127,
+    "domain_un": 81,
+    "comparison_axis_cells": 390,
+    "comparison_axis_pa": 94,
+    "comparison_axis_un": 296,
+    "comparison_axis_versions_scoped": 7,
+    "internal_archive": {
+      "name": "IOP_POP01-09_checkpoint_v0.2_internal.zip",
+      "sha256": "06f3834db41984a74b64bc5bc6ef4691b34dd5ef7ba6fcc609b6a7c07db81ca6",
+      "file_count": 4,
+      "zip_crc_pass": true,
+      "storage": "private conversation attachment; verified in working container; not committed"
+    }
   },
   "requests_sent": 0,
   "source_metadata_added": 28,

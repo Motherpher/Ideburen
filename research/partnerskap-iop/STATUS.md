@@ -57,3 +57,5 @@ Director authorized parallel POP01–09. 622 extracted Famna search rows (623 re
 
 ## POP checkpoint v0.2 — 2026-12-04
 14 baseline recovery retries; two substantive VGR bodies recovered, 50 baseline records unresolved. 24 new scoped agreement versions from 23 official locators; eight earlier reports matched; 25 still pending text checks. 93 working readable-version/document records before full reconciliation, not a certified population. Three new blocked original locators, two secondary reproductions excluded from official-source count. No full new codebook profile certified, no requests sent, no final losses. Previous CI 47253164700 passed. [Checkpoint](population/CHECKPOINT-v0.2.md). Programme unfinished; G2-B HOLD.
+
+Internal v0.2 receipt: 208 domain cells (127 PA, 81 UN); 390 comparison-axis cells (94 PA, 296 UN). Full new profiles certified: 0. Archive checksum in checkpoint JSON.
