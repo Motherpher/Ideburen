@@ -1,0 +1,43 @@
+{
+  "checkpoint": "v0.4",
+  "date": "2026-12-04",
+  "base_commit": "e5e77861d07131a52a50a1004f30f92f813c0699",
+  "programme_complete": false,
+  "background_execution": false,
+  "readability": {
+    "prior_working_count": 114,
+    "additional_scoped_versions": 12,
+    "working_count_before_full_reconciliation": 126,
+    "alternate_existing_sources_not_counted": 4,
+    "new_pending_body_locators": 3,
+    "earlier_reported_additions_confirmed_this_pass": 2,
+    "earlier_reported_additions_still_pending_text_check": 4,
+    "possible_additional_match_pending": 1,
+    "baseline_unresolved_after_recovery": 50,
+    "final_population": null,
+    "final_losses_new_pass": 0,
+    "folkuniversitetet_cross_authority_identity_pending": true
+  },
+  "source_metadata_added": 19,
+  "analysis": {
+    "new_full_codebook_profiles": 0,
+    "full_population_analysis_complete": false
+  },
+  "visual": {
+    "full_document_visual_verification": 0,
+    "screenshot_attempts": 6,
+    "screenshot_successes": 0
+  },
+  "requests_sent": 0,
+  "prior_ci": {
+    "run_id": "47258941976",
+    "conclusion": "success"
+  },
+  "governance": {
+    "G1": "PASS",
+    "G2A": "PASS_BOUNDED_PRIOR_PRODUCTS",
+    "G2B": "HOLD",
+    "raw_empirical_git": false,
+    "drive_upload": false
+  }
+}
