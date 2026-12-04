@@ -55,3 +55,6 @@ A versioned API/source registry and a policy separating juridical form from SNI 
 
 ## Partnerskap IOP — independent research work area
 [Partnerskap IOP](research/partnerskap-iop/README.md) studies Swedish idéburna offentliga partnerskap across sectors, actors and levels of government: needs, operating areas, activities, roles, mandates and institutional arrangements. [IOP-AF 1.0](research/partnerskap-iop/framework/IOP-AF-v1.0.md) is the approved design baseline. **G0 PASS; IOP-WP01–03 FÄRDIG MED ISSUES; G1 PASS for internal analysis, with evidence-use restrictions.** Internal Core production coding authorized; no research publication authorized. Uses existing source registry and HARP/rights gates; no parallel source authority.
+
+### IOP Core analysis
+Director G1 PASS (internal method). IOP-WP04 FÄRDIG MED ISSUES; [closure](research/partnerskap-iop/core/WP04-CLOSURE.md) and [QA receipt](research/partnerskap-iop/core/WP04-QA-RECEIPT.json). No publication approval; G2 and parent release gates remain HOLD.

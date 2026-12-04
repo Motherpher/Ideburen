@@ -167,3 +167,5 @@ iop_uk_010_dossier,public_web,public publisher,Uppsala Länsförbund Sverige 4H 
 iop_uk_011_dossier,public_web,public publisher,Uppsala kvinnojour — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
 iop_uk_012_dossier,public_web,public publisher,Uppsala rödakorskrets — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
 iop_uk_013_dossier,public_web,public publisher,Uppsala Stadsmission — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
+iop_stockholm_konsthallc_proposal,public_web,"Stockholms stad, nämndhandlingar",Konst i förskolan – förslag till IOP med Konsthall C,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_stockholm_magelungen_proposal,public_web,"Stockholms stad, nämndhandlingar",Magelungen – förslag till IOP med Magelungens fiskevårdsförening,public_original_url,,not_computed,direct_read_scoped_no_local_binary

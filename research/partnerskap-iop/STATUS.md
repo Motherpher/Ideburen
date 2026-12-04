@@ -9,7 +9,7 @@
 | IOP-WP02 | Heterogeneous pilot, 12–15 agreements | FÄRDIG MED ISSUES — 14/14 first-coded; 112 domain checks; private pilot archive verified |
 | IOP-WP03 | Internal coding revision and calibration | FÄRDIG MED ISSUES — Codebook 1.0; source precision issues remain |
 | IOP-G1 | Internal source-based method acceptance | PASS — Director approval, 2026-12-04 |
-| IOP-WP04 | National Core analysis | ÖPPNAD |
+| IOP-WP04 | National Core analysis | FÄRDIG MED ISSUES — 15 distinct primary scopes, 202 scoped assertions |
 | IOP-WP05 | Extended institutional analysis | EJ PÅBÖRJAD |
 | IOP-WP06 | Comparative synthesis and outputs | EJ PÅBÖRJAD |
 | IOP-G2 | Application/publication authorization | HOLD |
@@ -31,3 +31,6 @@ External coding, blind handoff and mandatory timing withdrawn. GI-09 and GI-12 c
 
 ## Current decision — 2026-12-04
 Director explicitly approved G1 and authorized WP04. See [G1 approval](pilot/G1-APPROVAL.md). G2 remains HOLD; historical HOLD entries above are superseded for G1 only.
+
+## WP04 closure — 2026-12-04
+Core internal analysis delivered. 106 baseline candidate dispositions, 15 primary agreement-text scopes, 2 historical versions, 9 partial, 14 proposals (2 outside baseline), 2 decision/memo profiles; 1 dependent annex. 202 scoped assertions, 105 primary. [Closure](core/WP04-CLOSURE.md) · [Acceptance](core/WP04-ACCEPTANCE.md) · [QA](core/WP04-QA-RECEIPT.json) · [Dispositions](core/candidate-disposition-wp04.csv). G1 PASS, G2 HOLD. WP05–06 EJ PÅBÖRJAD. No Drive upload. No national population certification, exhaustive clause audit or public empirical release.

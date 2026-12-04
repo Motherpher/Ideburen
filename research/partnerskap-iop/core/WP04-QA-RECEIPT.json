@@ -1,0 +1,49 @@
+{
+  "wp": "IOP-WP04",
+  "date": "2026-12-04",
+  "execution_status": "COMPLETED_WITH_ISSUES",
+  "g1": "PASS",
+  "g2": "HOLD",
+  "candidate_baseline": 106,
+  "candidate_dispositions": {
+    "X": 66,
+    "B": 9,
+    "A": 15,
+    "V": 2,
+    "C": 12,
+    "M": 2
+  },
+  "new_context_proposals": 2,
+  "profiles": 42,
+  "coded_profiles": 41,
+  "dependent_annexes": 1,
+  "source_linkages": 43,
+  "primary_unique_partnerships": 15,
+  "primary_authorities": 4,
+  "assertions": 202,
+  "assertions_by_group": {
+    "A": 105,
+    "V": 6,
+    "B": 36,
+    "C": 54,
+    "M": 1
+  },
+  "primary_domain_assertions": {
+    "D1": 29,
+    "D2": 35,
+    "D3": 41
+  },
+  "core_code_count": 49,
+  "observed_core_codes": 39,
+  "observed_primary_codes": 34,
+  "term_observation_rows": 47,
+  "case_relation_groups": 34,
+  "exact_e1_spans": 0,
+  "drive_uploads": 0,
+  "archive_filename": "IOP-WP04_Internal_Core_v1.0.zip",
+  "archive_sha256": "0b2adbfa53182f1f64fae3917bc092ec8d0e5ea3cf439a9e246ac53057031a27",
+  "archive_files": 12,
+  "archive_bytes": 62378,
+  "storage": "conversation attachment only; no Drive upload; not public Git",
+  "limitations": "Scoped source rereading and coding, not exhaustive clause-by-clause verification; 66 inventory candidates outside analyzed/context groups, some prior dispositions carried forward. No national census or executed status."
+}

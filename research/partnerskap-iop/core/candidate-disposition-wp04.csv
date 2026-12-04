@@ -1,0 +1,107 @@
+candidate_id,source_id,authority,wp04_disposition,scope,new_review,prior_disposition,prior_issue,current_limit,disposition_date
+IOP-C-SK-001,iop_sk_001,Region Skåne,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-002,iop_sk_002,Region Skåne,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_ACCESS_OR_TEXT,GI-01,"Nine main pages visually read; signature marks visible, authenticity not validated; follow-up annex 1 missing. Main text scope only.",2026-12-04
+IOP-C-SK-003,iop_sk_003,Region Skåne,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-004,iop_sk_004,Region Skåne,X,Visual identity/background pages only; no case-specific Core assertion.,IDENTITY_SCOPE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-005,iop_sk_005,Region Skåne,X,Visual identity/background pages only; no case-specific Core assertion.,IDENTITY_SCOPE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-006,iop_sk_006,Region Skåne,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_ACCESS_OR_TEXT,GI-01,Page 6 visual Core passages only.,2026-12-04
+IOP-C-SK-007,iop_sk_007,Region Skåne,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-008,iop_sk_008,Region Skåne,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_ACCESS_OR_TEXT,GI-01,Page 6 visual Core passage only.,2026-12-04
+IOP-C-SK-009,iop_sk_009,Region Skåne,X,Visual identity/background pages only; no case-specific Core assertion.,IDENTITY_SCOPE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-010,iop_sk_010,Region Skåne,X,Visual identity/background pages only; no case-specific Core assertion.,IDENTITY_SCOPE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-011,iop_sk_011,Region Skåne,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,EXCLUDED_ACCESS_OR_TEXT,GI-01,"Nine-page published agreement text read; historical 2022–2025; extension not established, signature not visually verified.",2026-12-04
+IOP-C-SK-012,iop_sk_012,Region Skåne,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-SK-013,iop_sk_013,Region Skåne,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_ACCESS_OR_TEXT,GI-01,Pages 3 and 6 visual scope only.,2026-12-04
+IOP-C-SK-014,iop_sk_014,Region Skåne,X,Visual identity/background pages only; no case-specific Core assertion.,IDENTITY_SCOPE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-HB-001,iop_hb_001,Helsingborgs stad,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_MISSING_FIGURE,GI-02,Main text available; missing material figure.,2026-12-04
+IOP-C-HB-002,iop_hb_002,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-003,iop_hb_003,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-004,iop_hb_004,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-005,iop_hb_005,Helsingborgs stad,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_MISSING_ANNEX,GI-02,Main text; activity-plan annex missing.,2026-12-04
+IOP-C-HB-006,iop_hb_006,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-007,iop_hb_007,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-008,iop_hb_008,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-009,iop_hb_009,Helsingborgs stad,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_UNREADABLE,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-HB-010,iop_hb_010,Helsingborgs stad,V,Historical Corner comparison version; no duplicate partner count.,SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,GI-07/10: version comparator,2026-12-04
+IOP-C-HB-011,iop_hb_011,Helsingborgs stad,V,Historical Corner comparison version; no duplicate partner count.,SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,GI-07/10: version comparator,2026-12-04
+IOP-C-HB-012,iop_hb_012,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-HB-013,iop_hb_013,Helsingborgs stad,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-HB-014,iop_hb_014,Helsingborgs stad,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_MISSING_ANNEX,GI-02,Main text; work plan missing.,2026-12-04
+IOP-C-HB-015,iop_hb_015,Helsingborgs stad,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-HB-016,iop_hb_016,Helsingborgs stad,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-UK-001,iop_uk_001_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-002,iop_uk_fyris_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,"Proposal text reviewed; two committee approvals located, final complete approved version not established.",2026-12-04
+IOP-C-UK-003,iop_uk_003_dossier,Uppsala kommun,M,Decision/preparation context only; not agreement clauses.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,Memo and committee decision located; actual agreement appendix not returned; contextual observation only.,2026-12-04
+IOP-C-UK-004,iop_uk_004_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-005,iop_uk_005_dossier,Uppsala kommun,M,Decision/preparation context only; not agreement clauses.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,Memo only; actual agreement appendix not returned; 2026–2029/2030 discrepancy remains.,2026-12-04
+IOP-C-UK-006,iop_uk_006_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-007,iop_uk_studie_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-008,iop_uk_008_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-009,iop_uk_009_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-010,iop_uk_010_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-011,iop_uk_011_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-012,iop_uk_012_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-UK-013,iop_uk_013_dossier,Uppsala kommun,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-TR-001,iop_tr_001,Trelleborgs kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-TR-002,iop_tr_002,Trelleborgs kommun,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-TR-003,iop_tr_003,Trelleborgs kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-TR-004,iop_tr_004,Trelleborgs kommun,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-UM-001,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-002,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-003,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-004,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-005,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-006,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-007,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-008,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UM-009,,Umeå kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LU-001,,Lunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LU-002,,Lunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LU-003,,Lunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LU-004,,Lunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-001,iop_vg_001,Västra Götalandsregionen,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_MISSING_ANNEX,GI-02,Main text; nine separate agreements not reviewed.,2026-12-04
+IOP-C-VG-002,iop_vg_002,Västra Götalandsregionen,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-VG-003,iop_vg_003,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-004,iop_vg_004,Västra Götalandsregionen,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-VG-005,iop_vg_005,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-006,iop_vg_006,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-007,iop_vg_007,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-008,iop_vg_008,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-009,iop_vg_009,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-010,iop_vg_010,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-011,iop_vg_011,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-012,iop_vg_012,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-013,iop_vg_013,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-014,iop_vg_014,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-015,iop_vg_015,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-016,iop_vg_016,Västra Götalandsregionen,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-VG-017,iop_vg_017,Västra Götalandsregionen,A,"Published agreement text; scoped D1–D3 coding, not execution proof.",SCOPED_REVIEW,ADMITTED_INTERNAL_TEXT,GI-06,"GI-06/10/11: no full RefA, exact spans or execution proof",2026-12-04
+IOP-C-VG-018,iop_vg_018,Västra Götalandsregionen,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-019,iop_vg_019,Västra Götalandsregionen,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-VG-020,iop_vg_020,Västra Götalandsregionen,B,Limited source passages only; no full agreement profile claim.,SCOPED_REVIEW,EXCLUDED_MISSING_ANNEX,GI-02,Main text; three referenced annexes not reviewed; future term.,2026-12-04
+IOP-C-ST-001,,Stenungsunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-ST-002,,Stenungsunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-ST-003,,Stenungsunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-ST-004,,Stenungsunds kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-JK-001,,Jönköpings kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-JK-002,,Jönköpings kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-001,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-002,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-003,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-004,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-005,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-006,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-007,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-008,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-009,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-010,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-011,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-012,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-KA-013,,Karlstads kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-RU-001,,Region Uppsala,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-UK-014,iop_uk_014,Uppsala kommun,X,WP04 attempt returned no usable relevant body.,ATTEMPT_NO_USABLE_CORE,EXCLUDED_ACCESS_OR_TEXT,GI-01,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-GO-001,iop_go_001,Göteborgs Stad,C,Proposal clauses separately coded; final approved agreement not established.,SCOPED_REVIEW,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-04/07: proposal/memo status,2026-12-04
+IOP-C-GO-002,,Göteborgs Stad,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-GO-003,,Göteborgs Stad,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LI-001,iop_li_001,Linköpings kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,EXCLUDED_PROPOSAL_OR_DECISION,GI-04,GI-01–05/07–08 as applicable,2026-12-04
+IOP-C-LI-002,,Linköpings kommun,X,WP01 disposition carried forward; not newly reopened in WP04.,NOT_REOPENED,CONTEXT_DISCOVERY_ONLY,GI-03,GI-01–05/07–08 as applicable,2026-12-04
