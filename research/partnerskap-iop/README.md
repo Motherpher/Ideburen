@@ -61,3 +61,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## Current G2 decision
 [G2-A approval](synthesis/G2-A-APPROVAL.md): P01–P09 authorized for bounded internal organizational application in separate work; national research and public repository boundaries unchanged. G2-B HOLD. WP05/WP06 CI passed. No new method gate or Drive storage.
+
+## Full readable population
+[Population scope and readability inventory](corpus/POPULATION-SCOPE.md): all readable documents eligible; no strategic sampling. Confirmed minimum 60, not final unique partnership count or complete analysis.

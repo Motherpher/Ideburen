@@ -174,3 +174,7 @@ ref_iop_r01_ctx_en_guidelines,0,Enköpings kommun,single_or_reference
 ref_iop_r01_ctx_en_study,0,Enköpings kommun,single_or_reference
 ref_iop_r01_ctx_hammaro,0,Hammarö kommun,single_or_reference
 ref_iop_r01_ctx_harryda,0,Härryda kommun,single_or_reference
+ref_iop_population_vg_suicidezero_alt,0,Västra Götalandsregionen,single_or_reference
+ref_iop_population_stockholm_convictus,0,Stockholms stad,single_or_reference
+ref_iop_population_go_oscar,0,Göteborgs Stad,single_or_reference
+ref_iop_population_stockholm_dromstort,0,Stockholms stad,single_or_reference

@@ -185,3 +185,7 @@ iop_r01_ctx_en_guidelines,public_web,R01 source recovery,Riktlinjer idéburet of
 iop_r01_ctx_en_study,public_web,R01 source recovery,"Kommunfullmäktige – IOP förstudie, mötesingång",public_original_url,,not_computed,not_acquired_direct_reading
 iop_r01_ctx_hammaro,public_web,R01 source recovery,Riktlinjer för idéburet offentligt partnerskap,public_original_url,,not_computed,not_acquired_direct_reading
 iop_r01_ctx_harryda,public_web,R01 source recovery,Författningssamling,public_original_url,,not_computed,not_acquired_direct_reading
+iop_population_vg_suicidezero_alt,public_web,IOP population access revision,"Suicide Zero – IOP, alternativ avtalstext",public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_population_stockholm_convictus,public_web,IOP population access revision,Convictus – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_population_go_oscar,public_web,IOP population access revision,Frivilligcentralen Oscar – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_population_stockholm_dromstort,public_web,IOP population access revision,Drömstort – IOP,public_original_url,,not_computed,direct_read_scoped_no_local_binary

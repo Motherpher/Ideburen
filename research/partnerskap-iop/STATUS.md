@@ -46,3 +46,6 @@ All nine products P01–P09 delivered internally; 498 assertions, 45 profiles, 4
 
 ## Current G2 decision — 2026-12-04
 Director approved bounded internal organizational application of P01–P09. [G2-A approval](synthesis/G2-A-APPROVAL.md). G2-B and parent publication gates HOLD; G1 PASS. WP05 CI 47241081806 and WP06 CI 47242754597 verified successful. Prior closure statuses and evidence restrictions retained. No active WP, no new general gates, no public empirical release or Drive upload. Historical G2 HOLD statements describe the state before this decision.
+
+## Population scope correction — 2026-12-04
+Director requires D1–D8 method application to 100% of readable identified agreement documents, no strategic exclusion. [Population scope](corpus/POPULATION-SCOPE.md) and [readability inventory](corpus/POPULATION-READABILITY-v1.0.csv): confirmed minimum 60 readable documents; 52 baseline candidate rows unresolved. No full coverage claim, G1/G2-A PASS, G2-B HOLD. Historical WP closures preserved.
