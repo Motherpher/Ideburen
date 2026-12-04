@@ -55,3 +55,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## WP05 — Extended institutional analysis
 [Closure](extended/WP05-CLOSURE.md) · [Acceptance](extended/WP05-ACCEPTANCE.md) · [QA](extended/WP05-QA-RECEIPT.json). 20 profiles / 269 scoped assertions; private conversation attachment, no public empirical release. WP06 not started. G1 PASS; G2 HOLD.
+
+## WP06 — internal synthesis and knowledge products
+[Product register](synthesis/PRODUCT-REGISTER.md) · [Closure](synthesis/WP06-CLOSURE.md) · [Acceptance](synthesis/WP06-ACCEPTANCE.md) · [QA](synthesis/WP06-QA-RECEIPT.json) · [G2 decision preparation](synthesis/G2-DECISION-PREPARATION.md). All nine products delivered in private conversation attachment; no publication authorization. WP06 FÄRDIG MED ISSUES; G1 PASS, G2 HOLD.

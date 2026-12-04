@@ -11,7 +11,7 @@
 | IOP-G1 | Internal source-based method acceptance | PASS — Director approval, 2026-12-04 |
 | IOP-WP04 | National Core analysis | FÄRDIG MED ISSUES — R01 revised to 45 profiles, 229 scoped assertions, 15 primary scopes |
 | IOP-WP05 | Extended institutional analysis | FÄRDIG MED ISSUES — 20 profiles, 21 documents, 269 scoped assertions |
-| IOP-WP06 | Comparative synthesis and outputs | EJ PÅBÖRJAD |
+| IOP-WP06 | Comparative synthesis and outputs | FÄRDIG MED ISSUES — P01–P09 delivered internally; 498 scoped assertions; G2 decision preparation |
 | IOP-G2 | Application/publication authorization | HOLD |
 
 106 candidate records; 96 previously registered IOP URLs re-tested (text_returned=60, target_unreachable=14, returned_no_text=7, timeout=14, page_not_found=1); 21 new canonical discovery locators; 168 total repository source rows. 16 full relevant agreement versions admitted for internal text use, including two historical Corner comparison versions; 14 distinct pilot partnership scopes; one fully read financial annex; 5 main texts read but materially incomplete (4 missing annexes, 1 missing figure); one signature-only body excluded; all remaining candidates explicitly dispositioned. 13 Uppsala dossier links located and access-tested; 12 returned text, 1 timed out. Counts are document/candidate units, not a census.
@@ -40,3 +40,6 @@ IOP-R01 FÄRDIG MED ISSUES. R01.1–5 executed within evidenced scope. [Closure]
 
 ## WP05 closure — 2026-12-04
 D4–D8 completed within selected Extended scope. 15 primary scopes, 5 contrast/version profiles and 1 dependent annex. 269 assertions, 100 domain cells, 200 qualitative comparison cells, 20 coherence memos, 18 change mechanisms, 134 Core navigation links. [Closure](extended/WP05-CLOSURE.md) · [Acceptance](extended/WP05-ACCEPTANCE.md) · [QA](extended/WP05-QA-RECEIPT.json). G1 PASS, G2 HOLD; WP06 EJ PÅBÖRJAD. Earlier source issues remain scoped. No Drive upload or external dependencies.
+
+## WP06 closure — 2026-12-04
+All nine products P01–P09 delivered internally; 498 assertions, 45 profiles, 46 source documents, 92/120 observed codes, 47 term observations, 14 checked short excerpts, six construction patterns, seven design principles. [Closure](synthesis/WP06-CLOSURE.md) · [Acceptance](synthesis/WP06-ACCEPTANCE.md) · [QA](synthesis/WP06-QA-RECEIPT.json) · [G2 decision preparation](synthesis/G2-DECISION-PREPARATION.md). WP00–06 and R01 closed, no active WP. G1 PASS; G2 HOLD. No public release, no Drive uploads, no external dependencies. Historical status entries do not supersede current table.

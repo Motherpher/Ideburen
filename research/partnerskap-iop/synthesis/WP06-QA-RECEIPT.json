@@ -1,0 +1,81 @@
+{
+  "wp": "IOP-WP06",
+  "date": "2026-12-04",
+  "execution_status": "COMPLETED_WITH_ISSUES",
+  "g1": "PASS",
+  "g2": "HOLD",
+  "baseline_sha256": {
+    "R01": "7345986cc818adc908782a1ce14c5f53c70a599d512a99c59988abe32c3a8cbd",
+    "WP05": "0f005082f81e6252f40f11799cfe7b778c78e54515693de6e385940df109beea"
+  },
+  "core": 229,
+  "extended": 269,
+  "assertions": 498,
+  "source_documents": 46,
+  "profiles": 45,
+  "extended_profiles": 20,
+  "primary_families": 15,
+  "primary_authorities": 4,
+  "group_counts": {
+    "A": 311,
+    "V": 23,
+    "B": 53,
+    "C": 104,
+    "M": 3,
+    "ANNEX": 4
+  },
+  "domain_counts": {
+    "D1": 70,
+    "D2": 65,
+    "D3": 94,
+    "D4": 51,
+    "D5": 65,
+    "D6": 74,
+    "D7": 38,
+    "D8": 41
+  },
+  "evidence_status": {
+    "EX": 480,
+    "IM": 1,
+    "PA": 12,
+    "AM": 5
+  },
+  "codebook_codes": 120,
+  "observed_codes": 92,
+  "term_observations": 47,
+  "distinct_term_strings": 40,
+  "term_previous_document_matches": 45,
+  "new_visual_term_checks": 2,
+  "short_excerpts": 14,
+  "visual_excerpts": 4,
+  "exact_full_E1_clauses": 0,
+  "comparison_cells": 425,
+  "new_K01_K05_navigation_cells": 225,
+  "previous_K06_K15_cells": 200,
+  "patterns": 6,
+  "design_principles": 7,
+  "rqs": 12,
+  "previous_pilot_dispositions": 569,
+  "prior_provisional": 478,
+  "products": 9,
+  "g2_source_dispositions": 46,
+  "g2_product_dispositions": 9,
+  "drive_uploads": 0,
+  "archive": {
+    "name": "IOP-WP06_Internal_Synthesis_v1.0.zip",
+    "sha256": "a09925647b1f4745e8dd47cfc6eeccd11aa357c8a889d705f0a1316f94ab9878",
+    "bytes": 213122,
+    "files": 37,
+    "storage": "conversation attachment only"
+  },
+  "checks": [
+    "R01/WP05 archive hashes and zip integrity",
+    "498 unique assertion IDs; canonical code/domain and source/partnership/version references",
+    "120 codebook rule rows identical to current GitHub except prior status column",
+    "14 short excerpt IDs linked, per-source quotation length checked",
+    "K06–15/coherence/finance evidence references",
+    "9 product entry files present and local links resolve",
+    "37-file final archive integrity and checksums"
+  ],
+  "limitations": "Internal synthesis of scoped E2 coding; no full-clause E1 certification, full RefA, national population inference, legal compliance or public release."
+}
