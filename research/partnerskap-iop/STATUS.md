@@ -1,6 +1,6 @@
 # Partnerskap IOP — Status
 
-**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.2](population/CHECKPOINT-v0.2.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
+**Current: 2026-12-04 — POP01–09 national programme unfinished.** [Current programme](population/README.md) · [checkpoint v0.3](population/CHECKPOINT-v0.3.md) · [open issues](population/OPEN-ISSUES.csv). WP00–06 and R01 remain historical closed executions; no background execution asserted. The historical entries below are preserved.
 2026-12-03. [WP status protocol](WORK-PACKAGE-PROTOCOL.md). G0 design baseline approved, IOP-AF 1.0 unchanged.
 
 | WP / gate | Deliverable | Status |
@@ -59,3 +59,6 @@ Director authorized parallel POP01–09. 622 extracted Famna search rows (623 re
 14 baseline recovery retries; two substantive VGR bodies recovered, 50 baseline records unresolved. 24 new scoped agreement versions from 23 official locators; eight earlier reports matched; 25 still pending text checks. 93 working readable-version/document records before full reconciliation, not a certified population. Three new blocked original locators, two secondary reproductions excluded from official-source count. No full new codebook profile certified, no requests sent, no final losses. Previous CI 47253164700 passed. [Checkpoint](population/CHECKPOINT-v0.2.md). Programme unfinished; G2-B HOLD.
 
 Internal v0.2 receipt: 208 domain cells (127 PA, 81 UN); 390 comparison-axis cells (94 PA, 296 UN). Full new profiles certified: 0. Archive checksum in checkpoint JSON.
+
+## POP checkpoint v0.3 — 2026-12-04
+21 additional scoped-readable versions, 19 earlier conversational additions matched; six still pending text checks. Working count 114 before full version reconciliation, including unresolved Koncensus cross-authority relation. 50 baseline rows unresolved; two new blocked body locators and five context leads. No final population or losses, no full new codebook profile certified, no requests sent. [Checkpoint](population/CHECKPOINT-v0.3.md). Prior CI passed; G2-B HOLD.
