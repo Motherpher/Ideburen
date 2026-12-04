@@ -67,3 +67,6 @@ Director G1 PASS (internal method). IOP-WP04 FÄRDIG MED ISSUES; [closure](resea
 
 ### IOP-WP06
 [Internal synthesis and knowledge products P01–P09](research/partnerskap-iop/synthesis/PRODUCT-REGISTER.md) delivered; [closure](research/partnerskap-iop/synthesis/WP06-CLOSURE.md). G1 PASS, G2 HOLD; no parent release-gate change.
+
+### IOP current application decision
+[G2-A PASS](research/partnerskap-iop/synthesis/G2-A-APPROVAL.md): bounded internal organizational application of P01–P09 authorized. G2-B HOLD, parent release gates unchanged. All IOP work packages closed. WP05 and WP06 CI passed.

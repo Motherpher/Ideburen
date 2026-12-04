@@ -66,3 +66,6 @@ GI-01/02: NSPH primary text recovered for this reading; Nätverket main text vis
 
 ## WP06 synthesis disposition — 2026-12-04
 GI-10 partly reduced: both prior unavailable NSPH terms verified visually and textually on page 6; 45 previous document-token hits retained. 14 checked short excerpts, four visual, ten text-based; not complete E1 clauses. GI-01–08/10–11 remain scoped; 18 non-EX consolidated assertions explicitly retained, 478 earlier provisional pilot assertions not upgraded. GI-06 full RefA/status/rights/privacy/publication still G2. GI-09/12 withdrawn. WP06 FÄRDIG MED ISSUES; no active WP or new general gate. [G2 decision preparation](synthesis/G2-DECISION-PREPARATION.md).
+
+## G2-A decision — 2026-12-04
+[G2-A PASS](synthesis/G2-A-APPROVAL.md) for bounded internal organizational application. G2-B HOLD; GI-06 publication requirements and parent release gates unchanged. Other evidence-specific issues retained, GI-09/12 withdrawn. No automatic evidence upgrade or new general gate.

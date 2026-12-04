@@ -14,3 +14,5 @@ Internal product inventory, 2026-12-04. Product contents are in the private conv
 | P09 | Comparative Report | Synthesis of RQ01–RQ12 |
 
 All are delivered internal with limits, not publication-approved. See [QA receipt](WP06-QA-RECEIPT.json) and [G2 decision preparation](G2-DECISION-PREPARATION.md).
+
+**Current authorization (2026-12-04):** all nine products approved for bounded internal organization-specific application under [G2-A](G2-A-APPROVAL.md). External publication remains HOLD. Evidence limitations unchanged.

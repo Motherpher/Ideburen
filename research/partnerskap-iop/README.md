@@ -1,7 +1,7 @@
 # Partnerskap IOP
 
 **Work area:** IOP · **Canonical repository:** Motherpher/Ideburen · **Established:** 2026-12-03.
-**Status:** IOP-AF 1.0 / G0 PASS / WP01 FÄRDIG MED ISSUES / WP02 FÄRDIG MED ISSUES (14 internal S2 scopes first-coded) / WP03 FÄRDIG MED ISSUES / G1 PASS (internal method) / WP04 FÄRDIG MED ISSUES.
+**Status:** IOP-AF 1.0 / G0 PASS / G1 PASS / WP00–06 and R01 closed / G2-A PASS (bounded internal application) / G2-B HOLD (external publication).
 
 ## Purpose
 National, sector- and actor-independent comparative analysis of the language, definitions, roles and institutional construction of idéburna offentliga partnerskap (IOP). Core focus: needs areas, operational areas, intervention/activity areas and actors' functions, mandates and commitments. Historical and contemporary agreements are eligible; distinguish proposals, versions and executed agreements. No assertion of national census coverage.
@@ -58,3 +58,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## WP06 — internal synthesis and knowledge products
 [Product register](synthesis/PRODUCT-REGISTER.md) · [Closure](synthesis/WP06-CLOSURE.md) · [Acceptance](synthesis/WP06-ACCEPTANCE.md) · [QA](synthesis/WP06-QA-RECEIPT.json) · [G2 decision preparation](synthesis/G2-DECISION-PREPARATION.md). All nine products delivered in private conversation attachment; no publication authorization. WP06 FÄRDIG MED ISSUES; G1 PASS, G2 HOLD.
+
+## Current G2 decision
+[G2-A approval](synthesis/G2-A-APPROVAL.md): P01–P09 authorized for bounded internal organizational application in separate work; national research and public repository boundaries unchanged. G2-B HOLD. WP05/WP06 CI passed. No new method gate or Drive storage.

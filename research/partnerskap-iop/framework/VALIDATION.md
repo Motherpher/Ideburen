@@ -12,3 +12,5 @@ G1 criteria:
 No code, scripts, machine-readable codebooks or technical archives in Google Drive. Repository holds methods, scripts and permitted metadata; restricted empirical staging stays outside public Git, with user-facing analytical deliverables available directly. Do not upload unpublished extracts or personal data. Historical commits and QA receipts record prior work, not current requirements. See [internal acceptance procedure](../pilot/G1-INTERNAL-ACCEPTANCE.md).
 
 **G1 PASS — 2026-12-04.** Director approved internal analysis under evidence-use restrictions. See [approval](../pilot/G1-APPROVAL.md). No independent reliability or G2 approval claimed.
+
+**G2-A PASS — 2026-12-04.** See [Director approval](../synthesis/G2-A-APPROVAL.md). G2-B remains HOLD with applicable RefA, rights, privacy and release requirements. No new general method gate.

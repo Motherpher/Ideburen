@@ -1,5 +1,5 @@
 # G2 — decision preparation
-2026-12-04. **HOLD. No Director approval recorded.** G1 internal method remains PASS.
+2026-12-04. **Historical preparation. Superseded for internal application by [G2-A approval](G2-A-APPROVAL.md); G2-B remains HOLD.** G1 internal method remains PASS.
 
 ## Proposed separation of decision scope
 A. Internal organization-specific application: Director may explicitly authorize use of scoped P01–P09 knowledge products for a specific internal task. Validate current agreement, actor authority, applicable requirements and relevant passages before drafting or adopting concrete terms. No current Barnombudet agreement certified by WP06.
@@ -10,3 +10,5 @@ This is a proposal to distinguish decision scopes, not a change to gate authorit
 
 ## Proposed decision
 Accept the internal knowledge products as scoped research outputs. Explicitly decide any specific internal application separately from public release. No external publication decision recommended until applicable requirements pass.
+
+Decision recorded 2026-12-04: G2-A PASS, G2-B HOLD. See [approval](G2-A-APPROVAL.md).
