@@ -1,0 +1,16 @@
+relation_id,from_id,to_id,relation,status,evidence_or_issue
+VR-01,IOP-C-HB-011,IOP-C-HB-010,same_family_distinct_version,VERIFIED_TEXT,Corner continuity explicitly described; 2024 Jan–Jun version not located
+VR-02,IOP-C-HB-010,IOP-C-HB-006,same_family_distinct_version,VERIFIED_TEXT,Same parties and operation; 2025–27 continuation
+VR-03,IOP-C-HB-012,IOP-C-HB-011,separate_partnership_same_template,VERIFIED_TEXT,Verdandi Kämpen versus Pingstkyrkan Corner
+VR-04,IOP-C-HB-002,IOP-C-HB-007,separate_scope_same_actors,VERIFIED_TEXT,Youth support 2026–29 vs general support 2025–28; distinct scopes
+VR-05,IOP-C-VG-004,iop_vg_kraftens_bilaga,has_appendix,VERIFIED_TEXT,OSN 2026-00304 both; filename docket not authoritative
+VR-06,IOP-C-HB-009,IOP-C-HB-015,possible_version_relation,UNRESOLVED,GI-07
+VR-07,IOP-C-HB-005,IOP-C-HB-013,possible_version_relation,UNRESOLVED,GI-07
+VR-08,IOP-C-GO-002,IOP-C-GO-003,possible_version_relation,UNRESOLVED,GI-07
+VR-09,IOP-C-LI-001,IOP-C-LI-002,possible_version_relation,UNRESOLVED,GI-07
+VR-10,IOP-C-VG-011,IOP-C-VG-004,possible_predecessor,UNRESOLVED,GI-07
+VR-R01-01,IOP-C-UK-005,iop_uk_rfsisu_other,period_conflict_resolved,VERIFIED_CLAUSE_AND_DECISIONS,Period clause 2026–29 and four board approvals; final signed copy not established.
+VR-R01-02,IOP-C-UK-012,iop_r01_uk_redcross_decision,period_corroborated,VERIFIED_DECISION_CONTEXT,Later board protocol refers to approved 2024–27.
+VR-R01-03,IOP-C-UK-014,IOP-C-RU-001,separate_public_authority_families,VERIFIED_PUBLIC_CONTEXT,Municipal agreement ended 2025; separate regional partnership confirmed; signed texts not established.
+VR-R01-04,IOP-C-UM-001,iop_r01_umea_childrights_decision,one_multipartner_scope,VERIFIED_DECISION_CONTEXT,"Three organizations, one IOP; agreement text absent."
+VR-R01-05,IOP-C-UK-007,iop_r01_uk_labour_decision,period_corroborated,VERIFIED_DECISION_CONTEXT,Three board approvals 2026–28.

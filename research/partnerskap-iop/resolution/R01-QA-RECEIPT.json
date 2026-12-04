@@ -1,0 +1,57 @@
+{
+  "id": "IOP-R01",
+  "date": "2026-12-04",
+  "status": "COMPLETED_WITH_ISSUES",
+  "g1": "PASS",
+  "g2": "HOLD",
+  "baseline_candidates": 106,
+  "candidate_dispositions": {
+    "X": 64,
+    "B": 9,
+    "A": 15,
+    "V": 2,
+    "C": 14,
+    "M": 2
+  },
+  "legacy_rows": 133,
+  "legacy_new_related_locators": 8,
+  "new_sources": 16,
+  "canonical_sources": 186,
+  "retries": 30,
+  "profiles": 45,
+  "assertions": 229,
+  "new_assertions": 27,
+  "primary_cases": 15,
+  "primary_authorities": 4,
+  "groups": {
+    "A": 15,
+    "V": 2,
+    "B": 9,
+    "C": 17,
+    "M": 2
+  },
+  "assertion_groups": {
+    "A": 105,
+    "V": 6,
+    "B": 38,
+    "C": 77,
+    "M": 3
+  },
+  "term_checks": 47,
+  "exact_document_token": 45,
+  "unavailable_terms": 2,
+  "exact_e1_spans": 0,
+  "g1_dispositions": 569,
+  "g1_provisional": 478,
+  "g1_scope_checked": 89,
+  "g1_excluded": 2,
+  "g1_related_navigation_links": 80,
+  "private_archive": {
+    "name": "IOP-R01_Internal_Resolution_v1.0.zip",
+    "sha256": "7345986cc818adc908782a1ce14c5f53c70a599d512a99c59988abe32c3a8cbd",
+    "bytes": 76904,
+    "files": 14,
+    "storage": "conversation attachment only"
+  },
+  "drive_uploads": 0
+}

@@ -169,3 +169,19 @@ iop_uk_012_dossier,public_web,public publisher,Uppsala rödakorskrets — nämnd
 iop_uk_013_dossier,public_web,public publisher,Uppsala Stadsmission — nämndhandling,public URL in canonical manifest,,not_computed,not_acquired_direct_reading
 iop_stockholm_konsthallc_proposal,public_web,"Stockholms stad, nämndhandlingar",Konst i förskolan – förslag till IOP med Konsthall C,public_original_url,,not_computed,direct_read_scoped_no_local_binary
 iop_stockholm_magelungen_proposal,public_web,"Stockholms stad, nämndhandlingar",Magelungen – förslag till IOP med Magelungens fiskevårdsförening,public_original_url,,not_computed,direct_read_scoped_no_local_binary
+iop_r01_uk_culture_decision,public_web,R01 source recovery,Kulturnämndens protokoll 11 december 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_education_decision,public_web,R01 source recovery,Utbildningsnämndens protokoll 17 december 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_sport_decision,public_web,R01 source recovery,Idrotts- och fritidsnämndens protokoll 17 december 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_older_decision,public_web,R01 source recovery,Äldrenämndens protokoll 11 december 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_labour_decision,public_web,R01 source recovery,Arbetsmarknadsnämndens protokoll 19 december 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_redcross_decision,public_web,R01 source recovery,Arbetsmarknadsnämndens protokoll 28 november 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_uk_boiu_end,public_web,R01 source recovery,Kommunstyrelsens protokoll 27 maj 2025,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_umea_childrights_decision,public_web,R01 source recovery,"Kommunstyrelsens beslut om barnrättspartnerskap, i valnämndens mötesbok",public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ka_2026_notice,public_web,R01 source recovery,Karlstads kommun stärker samarbetet med civilsamhället,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_en_kj_proposal,public_web,R01 source recovery,IOP Kvinnojouren – avtalsförslag,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_li_nova_agreement_locator,public_web,R01 source recovery,"Novahuset – avtal, bilagelänk",public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ctx_mucf,public_web,R01 source recovery,Idéburet offentligt partnerskap,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ctx_en_guidelines,public_web,R01 source recovery,Riktlinjer idéburet offentligt partnerskap,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ctx_en_study,public_web,R01 source recovery,"Kommunfullmäktige – IOP förstudie, mötesingång",public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ctx_hammaro,public_web,R01 source recovery,Riktlinjer för idéburet offentligt partnerskap,public_original_url,,not_computed,not_acquired_direct_reading
+iop_r01_ctx_harryda,public_web,R01 source recovery,Författningssamling,public_original_url,,not_computed,not_acquired_direct_reading

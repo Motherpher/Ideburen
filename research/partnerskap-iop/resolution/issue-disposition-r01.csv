@@ -1,0 +1,13 @@
+issue,status,evidence,limit
+GI-01,OPEN_REDUCED,"30 X-source retries; historical municipal proposal recovered, other unusable bodies remain; NSPH repeat retrieval failed.",Only affected documents.
+GI-02,OPEN,Main text of Tryggare Sverige reread; missing annexes/figure not recovered.,No full-package claim.
+GI-03,OPEN_REDUCED,"Umeå decision, Karlstad announcement, separate regional partnership and Novahuset locator located.",No agreement admission from index or decision.
+GI-04,OPEN_REDUCED,RF-SISU/Studiefrämjandet/Gottsunda approvals and Red Cross later decision; Enköping and historic Barnombudet proposals read.,Final identical signed texts not verified.
+GI-05,OPEN_REDUCED,All 133 historical rows retained; eight additional related locator links; raw historic export absent.,No exact legacy equivalence.
+GI-06,OPEN_G2,Source IDs and Harvard locators added; scoped ITR1/2/4/5/6 distinctions; no comprehensive RefA or rights clearance.,G2 HOLD; no external review requirement.
+GI-07,OPEN_REDUCED,"RF-SISU and Red Cross periods, municipal/regional Barnombudet and Umeå multipartite identity clarified; other possible version relations remain.",No merge of unresolved versions.
+GI-08,OPEN_REDUCED,"Enköping and Umeå broaden proposal/decision context; 15 primary scopes, four authorities unchanged.",No national population inference.
+GI-09,CLOSED_WITHDRAWN,Previously withdrawn by Director.,No independent review.
+GI-10,OPEN_REDUCED,"45/47 WP04 term observations exact document-level token matches; 27 scoped E2 additions; 569 G1 decisions preserved, 80 source/code navigation links.",No exact E1 spans; 478 provisional remain; claim-level verification.
+GI-11,OPEN_REDUCED,Periods and parties clarified for selected cases; ambiguous dates/amounts/roles remain where unsupported.,Unresolved claim excluded or qualified.
+GI-12,CLOSED_WITHDRAWN,Previously withdrawn by Director.,No timed trial.

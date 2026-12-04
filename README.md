@@ -58,3 +58,6 @@ A versioned API/source registry and a policy separating juridical form from SNI 
 
 ### IOP Core analysis
 Director G1 PASS (internal method). IOP-WP04 FÄRDIG MED ISSUES; [closure](research/partnerskap-iop/core/WP04-CLOSURE.md) and [QA receipt](research/partnerskap-iop/core/WP04-QA-RECEIPT.json). No publication approval; G2 and parent release gates remain HOLD.
+
+### IOP-R01
+[Consolidated resolution](research/partnerskap-iop/resolution/R01-CLOSURE.md) closed with issues; G1 PASS, G2 HOLD. No parent release-gate change.

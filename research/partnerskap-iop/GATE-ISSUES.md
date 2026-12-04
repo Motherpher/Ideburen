@@ -57,3 +57,6 @@ G1 PASS by Director instruction. GI-10/11 remain evidence-specific, not blanket 
 
 ## WP04 disposition — 2026-12-04
 GI-01 partly mitigated: SK-011 read and admitted as S2 text, SK-002 visually read main text (GI-02 annex missing), SK-006/008/013 limited passages only. GI-02/04/07 remain for missing figures/annexes and final agreement/decision status, including Uppsala proposals. GI-08: primary corpus broadened to 4 authorities, no population inference. GI-10/11: 202 new bounded assertions; remaining exact E1 and unreviewed clauses are excluded from verified claims. GI-06 G2 remains. GI-05 unchanged; GI-09/12 remain withdrawn. See [candidate dispositions](core/candidate-disposition-wp04.csv). WP04 FÄRDIG MED ISSUES; G1 PASS; G2 HOLD. No additional universal gate introduced.
+
+## Current R01 disposition — 2026-12-04
+The current per-issue register is [issue-disposition-r01.csv](resolution/issue-disposition-r01.csv); earlier issue lists are historical, not current candidate-level dispositions. [Candidate dispositions](resolution/candidate-disposition-r01.csv). R01 FÄRDIG MED ISSUES; G1 PASS, G2 HOLD. GI-09/12 remain withdrawn; all other issues remain scoped to evidence, coverage or G2. No external dependencies introduced.

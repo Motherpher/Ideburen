@@ -49,3 +49,6 @@ Current decision: [G1 approval](pilot/G1-APPROVAL.md). WP04 internal Core execut
 
 ## WP04 Core — closed with issues
 [Closure](core/WP04-CLOSURE.md) · [Acceptance](core/WP04-ACCEPTANCE.md) · [QA receipt](core/WP04-QA-RECEIPT.json) · [106-candidate dispositions](core/candidate-disposition-wp04.csv). The internal analytical deliverables are conversation attachments; no public empirical release or Drive upload. WP05 not started.
+
+## R01 — consolidated issue resolution
+[Closure](resolution/R01-CLOSURE.md) · [Acceptance](resolution/R01-ACCEPTANCE.md) · [QA](resolution/R01-QA-RECEIPT.json) · [Current issues](resolution/issue-disposition-r01.csv). Revised private Core 45 profiles / 229 assertions; 15 primary scopes unchanged. G1 PASS; G2 HOLD; WP05 not started. No Drive technical storage.
