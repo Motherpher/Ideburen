@@ -1,0 +1,112 @@
+{
+  "id": "IOP-POP-FREEZE-2026-12-04-v1.0",
+  "cutoff": "2026-12-04",
+  "source_checkpoint": "v0.6",
+  "source_commit": "6cb98c994c96ab611b5f80ef71db62fbb1c65571",
+  "director_decision": "Stop further population acquisition here; produce updated report and repository state.",
+  "execution_state": "PAUSED_WITH_OPEN_ISSUES",
+  "programme_complete": false,
+  "background_execution": false,
+  "readable_working_records": 143,
+  "distinct_canonical_source_ids": 142,
+  "unique_partnerships": null,
+  "final_national_population": null,
+  "stage_counts": {
+    "baseline": 60,
+    "v0.1": 7,
+    "v0.2": 26,
+    "v0.3": 21,
+    "v0.4": 12,
+    "v0.5": 8,
+    "v0.6": 9
+  },
+  "authority_scope_counts": {
+    "Borås stad": 2,
+    "Botkyrka kommun / Botkyrkabyggen": 1,
+    "Enköpings kommun": 1,
+    "Göteborgs stad": 10,
+    "Göteborgs stad / Västra Götalandsregionen": 1,
+    "Helsingborgs stad": 14,
+    "Kalmar kommun": 4,
+    "Kristianstads kommun": 7,
+    "Malmö stad": 3,
+    "Region Gotland": 1,
+    "Region Skåne": 14,
+    "Stockholms stad": 43,
+    "Sundsvalls kommun": 2,
+    "Trelleborgs kommun": 2,
+    "Ulricehamns kommun": 2,
+    "Umeå kommun": 3,
+    "Upplands-Bro kommun": 2,
+    "Uppsala kommun": 14,
+    "Västerås stad": 4,
+    "Västra Götalandsregionen": 13
+  },
+  "analysis_status_counts": {
+    "DOMAIN_MATRIX_PARTIAL": 26,
+    "DOMAIN_PA": 7,
+    "NO_DOCUMENTED_STRUCTURED_SCREEN": 65,
+    "PRIOR_SCOPED_ANALYSIS": 43,
+    "RULE_SCREEN_PARTIAL": 2
+  },
+  "structured_scoped_or_rule_screen_records": 78,
+  "without_documented_structured_screen": 65,
+  "baseline_pending_exact_version": 50,
+  "previous_reported_additions_pending": 3,
+  "final_losses_new_pass": 0,
+  "canonical_source_records": 310,
+  "requests_sent": 0,
+  "source_reference": {
+    "collected_records_famna": 745,
+    "reported_partnerships_famna": 623,
+    "extracted_register_rows": 622,
+    "brå_march_2026_approx": 660
+  },
+  "prior_wp06": {
+    "profiles": 45,
+    "agreement_profiles": 43,
+    "decision_only_profiles": 2,
+    "extended_profiles": 20,
+    "assertions": 498,
+    "observed_codes": 92,
+    "term_observations": 47,
+    "comparison_cells": 425,
+    "patterns": 6,
+    "design_principles": 7
+  },
+  "pop_analytics": {
+    "v01_domain_pa": 56,
+    "v02_domain_cells": 208,
+    "v02_domain_pa": 127,
+    "v02_domain_un": 81,
+    "v02_axis_cells": 390,
+    "v02_axis_pa": 94,
+    "v02_axis_un": 296,
+    "v03_rule_cells": 240,
+    "v03_rule_pa": 105,
+    "v03_rule_un": 135,
+    "v03_axis_cells": 30,
+    "v03_axis_pa": 30,
+    "new_fully_accepted_profiles": 0
+  },
+  "prior_ci": {
+    "run_id": "47264443029",
+    "conclusion": "success"
+  },
+  "governance": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2A": "PASS_BOUNDED_PRIOR_PRODUCTS",
+    "G2B": "HOLD",
+    "parent_release": "unchanged",
+    "raw_empirical_git": false,
+    "drive_upload": false
+  },
+  "notes": [
+    "143 is a reconciled arithmetic union of source bridge records, not final deduplication or a count of unique partnership families.",
+    "One canonical source contains two embedded Kvinnohuset versions. No other normalized URL duplication identified; semantic/family and source identity reconciliation incomplete.",
+    "The 78/65 division is documentation coverage of working records, not completed D1–D8 coding.",
+    "Historical WP06 receipt is available; underlying private WP06 archive could not be reopened in current runtime. POP v0.1–0.3 private archives are available and hash checked.",
+    "No new sources sought after stop decision."
+  ]
+}
